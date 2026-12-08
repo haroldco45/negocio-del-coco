@@ -1,0 +1,36 @@
+name: Robot El Negocio del Coco (noticias y fotos)
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  push:
+    paths:
+      - "scripts/**"
+      - ".github/workflows/**"
+  workflow_dispatch:
+    inputs:
+      forzar_fotos:
+        description: "Volver a traer las fotos (1 = sí)"
+        required: false
+        default: "0"
+permissions:
+  contents: write
+concurrency:
+  group: robot
+  cancel-in-progress: false
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/robot.mjs
+        env:
+          FORZAR_FOTOS: ${{ github.event.inputs.forzar_fotos }}
+      - name: Guardar cambios
+        run: |
+          git config user.name "robot-negocio-del-coco"
+          git config user.email "robot@users.noreply.github.com"
+          git add data img/fotos
+          git diff --cached --quiet || (git commit -m "[skip netlify] Robot: noticias y fotos del coco $(TZ=America/Bogota date '+%Y-%m-%d %H:%M')" && git pull --rebase && git push)

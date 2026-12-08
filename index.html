@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<script>/* datos-desde-github: los datos y fotos del robot se leen directo de GitHub para no gastar créditos de Netlify */
+(function(){var R="https://raw.githubusercontent.com/haroldco45/negocio-del-coco/main/",P=["data/","img/fotos/"];if(location.hostname.indexOf('github.io')>=0)return;function m(p){p=decodeURIComponent(p).replace(/^\/+/,'');for(var i=0;i<P.length;i++){var x=P[i];if(x.slice(-1)==='/'?p.indexOf(x)===0:p===x)return p}return null}function g(a){try{var u=new URL(typeof a==='string'||a instanceof URL?String(a):a.url,location.href);if(u.origin!==location.origin)return null;var p=m(u.pathname);return p?R+p+u.search:null}catch(e){return null}}var F=window.fetch;if(F){window.fetch=function(a,o){var met=((o&&o.method)||(a&&a.method)||'GET').toUpperCase();var r=met==='GET'?g(a):null;if(!r)return F.apply(this,arguments);var s=this,A=arguments;return F.call(window,r,{cache:'no-store'}).then(function(x){return x.ok?x:F.apply(s,A)},function(){return F.apply(s,A)})}}addEventListener('error',function(e){var t=e.target;if(!t||t.tagName!=='IMG'||t.getAttribute('data-gh'))return;var r=g(t.getAttribute('src')||'');if(r){t.setAttribute('data-gh','1');t.src=r}},true);})();</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Negocio del Coco · Las cuentas de una hectárea en Colombia</title>
+<meta name="description" content="¿60 millones al año con una hectárea de coco? Las cuentas con costos oficiales de la UPRA, precios de mercado y una calculadora para tu finca. Vibras Positivas HM.">
+<meta name="theme-color" content="#12301f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+
+<!-- Vista previa al compartir el enlace (foto real) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="El Negocio del Coco · Vibras Positivas HM">
+<meta property="og:title" content="El Negocio del Coco: ¿60 millones por hectárea? Hicimos las cuentas">
+<meta property="og:description" content="Costos oficiales de la UPRA, precios de mercado y una calculadora para saber cuánto deja una hectárea de coco en tu finca.">
+<meta property="og:image" content="https://raw.githubusercontent.com/haroldco45/negocio-del-coco/main/img/fotos/og-coco.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://negocio-del-coco.netlify.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/haroldco45/negocio-del-coco/main/img/fotos/og-coco.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800;9..144,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --selva:#12301f; --selva2:#0b1f14; --hoja:#4f8a2b; --lima:#8cc63f; --cascara:#7a4a24;
+  --pulpa:#f6f0e2; --oro:#e3b23c; --tinta:#17150f; --gris:#5f6157; --rojo:#b8442f;
+  --radio:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--pulpa);color:var(--tinta);line-height:1.55;overflow-x:hidden}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;letter-spacing:-.01em}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.kicker{font:800 .74rem Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--hoja);margin-bottom:10px}
+h2{font-size:clamp(1.9rem,6vw,3rem);font-weight:900;margin-bottom:14px}
+.lead{font-size:1.08rem;color:var(--gris);max-width:680px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Barra */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;transition:background .3s,box-shadow .3s}
+.top.solid{background:rgba(11,31,20,.93);backdrop-filter:blur(10px);box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.marca{font-family:Fraunces,serif;font-weight:900;color:#fff;font-size:1.15rem;text-decoration:none}
+.marca span{color:var(--oro)}
+.lang{display:flex;background:rgba(255,255,255,.16);border-radius:99px;padding:3px}
+.lang button{border:0;background:none;color:#fff;font:700 .8rem Inter;padding:6px 12px;border-radius:99px;cursor:pointer}
+.lang button.on{background:var(--oro);color:var(--selva2)}
+
+/* Hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:radial-gradient(ellipse at 70% 20%,#2f6a2c 0%,#12301f 55%,#0b1f14 100%)}
+.hero .bg{position:absolute;inset:0;background-position:center 45%;background-size:cover;opacity:0;transition:opacity 1.4s;animation:ken 24s ease-in-out infinite alternate}
+.hero .bg.on{opacity:1}
+@keyframes ken{from{transform:scale(1.04)}to{transform:scale(1.18) translate(-3%,-2%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 30%,rgba(11,31,20,.96) 100%)}
+.hero .in{position:relative;z-index:2;padding:0 22px 64px;max-width:820px}
+.chip{display:inline-block;background:var(--oro);color:var(--selva2);font:800 .72rem Inter;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:99px;margin-bottom:16px}
+.hero h1{font-size:clamp(2.6rem,10vw,5.2rem);font-weight:900}
+.hero h1 em{font-style:normal;color:var(--lima)}
+.hero p{font-size:1.12rem;margin:16px 0 26px;max-width:600px;color:#e9efe2}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer;text-decoration:none;font:800 .98rem Inter;padding:15px 22px;border-radius:14px;transition:transform .2s,box-shadow .2s}
+.btn:active{transform:scale(.97)}
+.btn.oro{background:var(--oro);color:var(--selva2);box-shadow:0 10px 24px rgba(227,178,60,.35)}
+.btn.claro{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn.verde{background:var(--hoja);color:#fff}
+.credito{position:absolute;right:10px;bottom:8px;z-index:3;font-size:.68rem;color:rgba(255,255,255,.65);max-width:60%;text-align:right}
+
+/* Cinta de cifras */
+.cinta{background:var(--selva2);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;border-top:1px solid rgba(255,255,255,.08)}
+.cinta .mov{display:inline-block;animation:mov 38s linear infinite}
+.cinta span{font:700 .95rem Inter;margin:0 26px}
+.cinta b{color:var(--oro)}
+@keyframes mov{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* Cuentas del reel */
+.reel{background:#fff}
+.ecuacion{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:28px}
+.num{background:var(--pulpa);border-radius:var(--radio);padding:20px;border:1px solid #e7dfc9}
+.num b{display:block;font-family:Fraunces,serif;font-size:2.2rem;font-weight:900;color:var(--selva)}
+.num small{color:var(--gris);font-weight:600}
+.num.top3{background:var(--selva);color:#fff;border:0}
+.num.top3 b{color:var(--oro)}
+.num.top3 small{color:#cfe0c4}
+.nota{margin-top:18px;padding:16px 18px;border-left:5px solid var(--oro);background:#fff8e6;border-radius:12px;color:#4a3d16}
+
+/* Argumentos */
+.args{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:30px}
+.arg{position:relative;border-radius:var(--radio);overflow:hidden;background:var(--selva);color:#fff;min-height:330px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 14px 30px rgba(18,48,31,.18);transition:transform .3s}
+.arg:hover{transform:translateY(-4px)}
+.arg .foto{position:absolute;inset:0;background:linear-gradient(135deg,#2f6a2c,#12301f);background-size:cover;background-position:center;transition:transform 6s}
+.arg:hover .foto{transform:scale(1.08)}
+.arg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 15%,rgba(11,31,20,.94) 70%)}
+.arg .tx{position:relative;z-index:2;padding:22px}
+.arg .big{font-family:Fraunces,serif;font-size:2.5rem;font-weight:900;color:var(--oro);line-height:1}
+.arg h3{font-size:1.3rem;margin:8px 0 6px}
+.arg p{font-size:.93rem;color:#e3ecd9}
+.arg .src{display:block;margin-top:8px;font-size:.72rem;color:#a9c49a}
+
+/* Calculadora */
+.calc{background:linear-gradient(170deg,#12301f 0%,#0b1f14 100%);color:#fff}
+.calc .kicker{color:var(--lima)}
+.calc .lead{color:#cfe0c4}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:28px}
+@media(max-width:820px){.panel{grid-template-columns:1fr}}
+.caja{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radio);padding:22px}
+.campo{margin-bottom:18px}
+.campo label{display:flex;justify-content:space-between;font-weight:700;font-size:.92rem;margin-bottom:6px}
+.campo label output{color:var(--oro);font-weight:800}
+.campo small{display:block;color:#a9c49a;font-size:.76rem;margin-top:4px}
+input[type=range]{width:100%;accent-color:var(--oro);height:28px}
+select,input[type=number],input[type=search]{width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font:600 1rem Inter}
+select option{color:#000}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.r{background:rgba(255,255,255,.07);border-radius:14px;padding:14px}
+.r small{display:block;color:#a9c49a;font-weight:600;font-size:.78rem}
+.r b{font-family:Fraunces,serif;font-size:1.5rem;font-weight:800}
+.r.grande{grid-column:1/-1;background:var(--oro);color:var(--selva2)}
+.r.grande small{color:#5a4510}
+.r.grande b{font-size:2.3rem}
+.r.mal{background:var(--rojo);color:#fff}
+canvas{width:100%;height:230px;margin-top:16px;background:rgba(0,0,0,.18);border-radius:14px}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.presets button{border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font:700 .82rem Inter;padding:9px 12px;border-radius:99px;cursor:pointer}
+.presets button.on{background:var(--lima);color:var(--selva2);border-color:var(--lima)}
+
+/* Escenarios */
+.esc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:28px}
+.e{background:#fff;border-radius:var(--radio);padding:22px;border:1px solid #e7dfc9;position:relative;overflow:hidden}
+.e.estrella{border:2px solid var(--hoja);box-shadow:0 14px 30px rgba(79,138,43,.18)}
+.e h3{font-size:1.35rem}
+.e .sub{color:var(--gris);font-size:.86rem;margin:4px 0 14px}
+.e dl{display:grid;grid-template-columns:1fr auto;gap:6px 10px;font-size:.92rem}
+.e dt{color:var(--gris)}
+.e dd{font-weight:800;text-align:right}
+.e .util{margin-top:14px;padding-top:12px;border-top:2px dashed #e7dfc9;font-family:Fraunces,serif;font-size:1.7rem;font-weight:900;color:var(--hoja)}
+.barra{height:10px;border-radius:99px;background:#eee6d2;margin-top:10px;overflow:hidden}
+.barra i{display:block;height:100%;background:linear-gradient(90deg,var(--hoja),var(--lima));width:0;transition:width 1.4s ease}
+
+/* Tabla UPRA */
+.upra{background:#fff}
+.tabla{overflow-x:auto;margin-top:24px;border-radius:var(--radio);border:1px solid #e7dfc9}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem}
+th,td{padding:12px 14px;text-align:right;border-bottom:1px solid #efe8d6}
+th:first-child,td:first-child{text-align:left}
+thead th{background:var(--selva);color:#fff;font-weight:700}
+tbody tr:hover{background:#faf6ea}
+td b{color:var(--hoja)}
+
+/* Cómo sí */
+.claves{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:26px}
+.clave{background:#fff;border-radius:var(--radio);padding:20px;border-top:5px solid var(--oro)}
+.clave .n{font-family:Fraunces,serif;font-weight:900;font-size:2rem;color:var(--oro);line-height:1}
+.clave h3{font-size:1.15rem;margin:6px 0}
+.clave p{font-size:.92rem;color:var(--gris)}
+
+/* Galería */
+.galeria{background:var(--selva2);color:#fff}
+.galeria .kicker{color:var(--lima)}
+.fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-top:24px}
+.fotos figure{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:#1d3b28}
+.fotos img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.fotos figure:hover img{transform:scale(1.07)}
+.fotos figcaption{position:absolute;inset:auto 0 0 0;padding:8px 10px;font-size:.68rem;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#ddd}
+.vacio{color:#a9c49a;padding:20px 0}
+
+/* Hoy */
+.hoy{background:linear-gradient(160deg,#fff 0%,#eef3e3 100%)}
+.hoyTop{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.estado{font-size:.85rem;color:var(--gris)}
+.estado b{color:var(--hoja)}
+.vivo{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--lima);margin-right:6px;animation:lat 1.4s infinite}
+@keyframes lat{50%{opacity:.25}}
+.buscar{display:flex;gap:10px;margin:18px 0}
+.buscar input{background:#fff;color:var(--tinta);border:1px solid #d9d0b8}
+.noticias{display:grid;gap:12px}
+.not{display:block;text-decoration:none;background:#fff;border-radius:14px;padding:16px 18px;border-left:5px solid var(--hoja);transition:transform .2s,box-shadow .2s}
+.not:hover{transform:translateX(4px);box-shadow:0 8px 20px rgba(0,0,0,.07)}
+.not .meta{font-size:.76rem;color:var(--gris);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.not h3{font-family:Inter,sans-serif;font-size:1rem;font-weight:700;margin-top:4px;line-height:1.35}
+.not.nuevo{border-left-color:var(--oro)}
+
+/* Cierre */
+.cierre{position:relative;color:#fff;text-align:center;background:var(--selva);overflow:hidden}
+.cierre .bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.35}
+.cierre .wrap{position:relative}
+.cierre h2{font-size:clamp(2rem,7vw,3.4rem)}
+.cierre p{color:#dfe9d6;max-width:620px;margin:0 auto 24px}
+.cierre .btns{justify-content:center}
+footer{background:#081710;color:#a9b9a0;font-size:.82rem;padding:34px 0 90px}
+footer a{color:#d9e6cf}
+footer ol{padding-left:18px;margin-top:8px}
+footer li{margin-bottom:4px}
+.flota{position:fixed;right:16px;bottom:18px;z-index:60;background:var(--hoja);color:#fff;font:800 .9rem Inter;text-decoration:none;padding:14px 18px;border-radius:99px;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <a class="marca" href="#inicio">Negocio <span>del Coco</span></a>
+  <div class="lang"><button data-l="es" class="on">ES</button><button data-l="en">EN</button></div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio" style="padding:0">
+  <div class="bg" id="heroBg"></div>
+  <div class="in">
+    <span class="chip" data-es="Vibras Positivas HM · Agro" data-en="Vibras Positivas HM · Agribusiness">Vibras Positivas HM · Agro</span>
+    <h1 data-html data-es="¿<em>60 millones</em> al año con una hectárea de coco?" data-en="<em>COP 60 million</em> a year from one hectare of coconut?">¿<em>60 millones</em> al año con una hectárea de coco?</h1>
+    <p data-es="Hicimos las cuentas con los costos oficiales de la UPRA, los precios del mercado y lo que dicen los investigadores. Spoiler: con buen manejo, el coco es de los mejores negocios del campo en el Caribe colombiano." data-en="We ran the numbers with official UPRA costs, market prices and research data. Spoiler: well managed, coconut is one of the best farm businesses in Colombia's Caribbean.">Hicimos las cuentas con los costos oficiales de la UPRA, los precios del mercado y lo que dicen los investigadores. Spoiler: con buen manejo, el coco es de los mejores negocios del campo en el Caribe colombiano.</p>
+    <div class="btns">
+      <a class="btn oro" href="#calculadora" data-es="Haz tus cuentas" data-en="Run your numbers">Haz tus cuentas</a>
+      <a class="btn claro" href="#por-que" data-es="Ver los argumentos" data-en="See the case">Ver los argumentos</a>
+    </div>
+  </div>
+  <div class="credito" id="heroCred"></div>
+</section>
+
+<div class="cinta"><div class="mov" id="cinta"></div></div>
+
+<!-- LAS CUENTAS DEL REEL -->
+<section class="reel" id="reel">
+  <div class="wrap reveal">
+    <div class="kicker" data-es="Las cuentas que se volvieron virales" data-en="The numbers that went viral">Las cuentas que se volvieron virales</div>
+    <h2 data-es="150 × 150 = un negocio serio" data-en="150 × 150 = a serious business">150 × 150 = un negocio serio</h2>
+    <p class="lead" data-es="Así lo planteó el reel: palmas por hectárea, por cocos de cada palma, por el precio del coco. Las cuentas cuadran." data-en="This is how the reel put it: palms per hectare, times coconuts per palm, times the price of a coconut. The math checks out.">Así lo planteó el reel: palmas por hectárea, por cocos de cada palma, por el precio del coco. Las cuentas cuadran.</p>
+    <div class="ecuacion">
+      <div class="num"><b class="cuenta" data-n="150">0</b><small data-es="palmas por hectárea" data-en="palms per hectare">palmas por hectárea</small></div>
+      <div class="num"><b class="cuenta" data-n="150">0</b><small data-es="cocos por palma al año" data-en="coconuts per palm per year">cocos por palma al año</small></div>
+      <div class="num"><b class="cuenta" data-n="22500">0</b><small data-es="cocos al año por hectárea" data-en="coconuts per hectare per year">cocos al año por hectárea</small></div>
+      <div class="num"><b class="cuenta" data-n="33.75" data-m="1">0</b><small data-es="millones a $1.500 el coco" data-en="million COP at 1,500 per coconut">millones a $1.500 el coco</small></div>
+      <div class="num top3"><b class="cuenta" data-n="60.75" data-m="1">0</b><small data-es="millones a $2.700 (precio pico)" data-en="million COP at 2,700 (peak price)">millones a $2.700 (precio pico)</small></div>
+    </div>
+    <div class="nota" data-html data-es="<b>Ojo, como dice el mismo reel:</b> eso es venta bruta. Abajo le restamos los costos reales de la UPRA y te mostramos cuánto queda limpio, y por qué aun así es un gran negocio." data-en="<b>Careful, as the reel itself says:</b> that is gross sales. Below we subtract the real UPRA costs and show what is left as profit, and why it is still a great business."><b>Ojo, como dice el mismo reel:</b> eso es venta bruta. Abajo le restamos los costos reales de la UPRA y te mostramos cuánto queda limpio, y por qué aun así es un gran negocio.</div>
+  </div>
+</section>
+
+<!-- ARGUMENTOS -->
+<section id="por-que">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker" data-es="Por qué es un negocio excelente" data-en="Why it is an excellent business">Por qué es un negocio excelente</div>
+      <h2 data-es="8 argumentos con números" data-en="8 arguments backed by numbers">8 argumentos con números</h2>
+      <p class="lead" data-es="Nada de promesas: cada dato tiene su fuente al final de la app." data-en="No hype: every figure is sourced at the end of the app.">Nada de promesas: cada dato tiene su fuente al final de la app.</p>
+    </div>
+    <div class="args" id="args"></div>
+  </div>
+</section>
+
+<!-- CALCULADORA -->
+<section class="calc" id="calculadora">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker" data-es="Calculadora de tu finca" data-en="Your farm calculator">Calculadora de tu finca</div>
+      <h2 data-es="¿Cuánto te deja a ti?" data-en="How much would you make?">¿Cuánto te deja a ti?</h2>
+      <p class="lead" data-es="Mueve los valores con los datos de tu zona. Los costos vienen precargados con lo que midió la UPRA en Córdoba, Sucre y Urabá." data-en="Adjust the values to your area. Costs come preloaded with what UPRA measured in Córdoba, Sucre and Urabá.">Mueve los valores con los datos de tu zona. Los costos vienen precargados con lo que midió la UPRA en Córdoba, Sucre y Urabá.</p>
+    </div>
+    <div class="panel">
+      <div class="caja">
+        <div class="presets" id="presets">
+          <button data-p="trad" data-es="Tradicional" data-en="Traditional">Tradicional</button>
+          <button data-p="mejo" data-es="Mejorado" data-en="Improved">Mejorado</button>
+          <button data-p="tecn" class="on" data-es="Tecnificado (reel)" data-en="High-tech (reel)">Tecnificado (reel)</button>
+        </div>
+        <div class="campo"><label><span data-es="Hectáreas" data-en="Hectares">Hectáreas</span><output id="oHa"></output></label><input type="range" id="ha" min="0.5" max="20" step="0.5" value="1"></div>
+        <div class="campo"><label><span data-es="Palmas por hectárea" data-en="Palms per hectare">Palmas por hectárea</span><output id="oPal"></output></label><input type="range" id="pal" min="100" max="205" step="1" value="150"><small data-es="Alto: ~143 (9×9 m). Enano: hasta ~205 (7,5×7,5 m)." data-en="Tall: ~143 (9×9 m). Dwarf: up to ~205 (7.5×7.5 m).">Alto: ~143 (9×9 m). Enano: hasta ~205 (7,5×7,5 m).</small></div>
+        <div class="campo"><label><span data-es="Cocos por palma al año" data-en="Coconuts per palm per year">Cocos por palma al año</span><output id="oCoc"></output></label><input type="range" id="coc" min="20" max="200" step="5" value="150"><small data-es="Con riego y fertilización se reportan ~160 (Agronomía Colombiana)." data-en="With irrigation and fertilization ~160 have been reported (Agronomía Colombiana).">Con riego y fertilización se reportan ~160 (Agronomía Colombiana).</small></div>
+        <div class="campo"><label><span data-es="Precio por coco en finca" data-en="Farm-gate price per coconut">Precio por coco en finca</span><output id="oPre"></output></label><input type="range" id="pre" min="500" max="3500" step="50" value="1500"></div>
+        <div class="campo"><label><span data-es="Costo anual por hectárea en producción" data-en="Yearly cost per hectare in production">Costo anual por hectárea en producción</span><output id="oCos"></output></label><input type="range" id="cos" min="1000000" max="12000000" step="100000" value="4400000"><small data-es="UPRA años 7-8: $1,7 M (Medio Sinú) a $4,4 M (Urabá). Si tecnificas con riego, súbelo." data-en="UPRA years 7-8: COP 1.7 M (Medio Sinú) to 4.4 M (Urabá). Add more if you irrigate.">UPRA años 7-8: $1,7 M (Medio Sinú) a $4,4 M (Urabá). Si tecnificas con riego, súbelo.</small></div>
+        <div class="campo"><label><span data-es="Inversión para sembrar (año 1) por hectárea" data-en="Planting investment (year 1) per hectare">Inversión para sembrar (año 1) por hectárea</span><output id="oEst"></output></label><input type="range" id="est" min="2000000" max="25000000" step="250000" value="5750000"><small data-es="UPRA: $2,4 M a $5,7 M. Con riego por goteo puede ser bastante más." data-en="UPRA: COP 2.4 M to 5.7 M. Drip irrigation can raise it a lot.">UPRA: $2,4 M a $5,7 M. Con riego por goteo puede ser bastante más.</small></div>
+        <div class="campo"><label><span data-es="Variedad" data-en="Variety">Variedad</span></label>
+          <select id="var">
+            <option value="4" data-es="Enano o híbrido: primera cosecha en el año 4" data-en="Dwarf or hybrid: first harvest in year 4">Enano o híbrido: primera cosecha en el año 4</option>
+            <option value="6" data-es="Alto tradicional: primera cosecha en el año 6 (UPRA)" data-en="Traditional tall: first harvest in year 6 (UPRA)">Alto tradicional: primera cosecha en el año 6 (UPRA)</option>
+          </select></div>
+      </div>
+      <div class="caja">
+        <div class="res">
+          <div class="r grande" id="rUtilBox"><small data-es="Te queda limpio cada año (plena producción)" data-en="Net profit per year (full production)">Te queda limpio cada año (plena producción)</small><b id="rUtil">—</b></div>
+          <div class="r"><small data-es="Cocos al año" data-en="Coconuts per year">Cocos al año</small><b id="rCocos">—</b></div>
+          <div class="r"><small data-es="Venta bruta al año" data-en="Gross sales per year">Venta bruta al año</small><b id="rVenta">—</b></div>
+          <div class="r"><small data-es="Costos al año" data-en="Costs per year">Costos al año</small><b id="rCostos">—</b></div>
+          <div class="r"><small data-es="Margen" data-en="Margin">Margen</small><b id="rMargen">—</b></div>
+          <div class="r"><small data-es="Te cuesta cada coco" data-en="Cost per coconut">Te cuesta cada coco</small><b id="rUnit">—</b></div>
+          <div class="r"><small data-es="Recuperas la inversión en" data-en="Payback in">Recuperas la inversión en</small><b id="rPay">—</b></div>
+          <div class="r grande" style="background:#fff;color:var(--selva)"><small data-es="Ganancia acumulada en 10 años" data-en="Cumulative profit in 10 years">Ganancia acumulada en 10 años</small><b id="r10">—</b></div>
+        </div>
+        <canvas id="graf" width="900" height="460"></canvas>
+        <small style="display:block;color:#a9c49a;font-size:.74rem;margin-top:8px" data-es="Barras: plata acumulada año por año. Rojo = todavía invirtiendo; verde = ya ganando. Supuestos: antes de cosechar el sostenimiento es ~45 % del costo en producción; la cosecha sube 30 % → 60 % → 100 %." data-en="Bars: cumulative cash year by year. Red = still investing; green = already profitable. Assumptions: pre-harvest upkeep ~45% of production cost; harvest ramps 30% → 60% → 100%.">Barras: plata acumulada año por año. Rojo = todavía invirtiendo; verde = ya ganando. Supuestos: antes de cosechar el sostenimiento es ~45 % del costo en producción; la cosecha sube 30 % → 60 % → 100 %.</small>
+        <div class="btns" style="margin-top:16px">
+          <button class="btn oro" id="compCalc" data-es="Enviar mis cuentas por WhatsApp" data-en="Send my numbers on WhatsApp">Enviar mis cuentas por WhatsApp</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESCENARIOS -->
+<section id="escenarios">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker" data-es="Tres fincas, una hectárea" data-en="Three farms, one hectare">Tres fincas, una hectárea</div>
+      <h2 data-es="Aun en el peor caso, gana" data-en="Even the worst case makes money">Aun en el peor caso, gana</h2>
+      <p class="lead" data-es="Mismo precio ($1.500 por coco) y el costo más alto que midió la UPRA ($4,4 M por hectárea al año). Lo que cambia es el manejo." data-en="Same price (COP 1,500 per coconut) and the highest cost UPRA measured (COP 4.4 M per hectare per year). What changes is management.">Mismo precio ($1.500 por coco) y el costo más alto que midió la UPRA ($4,4 M por hectárea al año). Lo que cambia es el manejo.</p>
+    </div>
+    <div class="esc" id="esc"></div>
+  </div>
+</section>
+
+<!-- UPRA -->
+<section class="upra" id="costos">
+  <div class="wrap reveal">
+    <div class="kicker" data-es="Costos oficiales · UPRA 2024" data-en="Official costs · UPRA 2024">Costos oficiales · UPRA 2024</div>
+    <h2 data-es="Lo que de verdad cuesta en nuestra región" data-en="What it really costs in our region">Lo que de verdad cuesta en nuestra región</h2>
+    <p class="lead" data-es="La UPRA midió cuatro zonas productoras de Antioquia, Córdoba y Sucre. Fíjate en la última columna: producir un kilo cuesta entre $409 y $813, y en el mercado mayorista el kilo se movió cerca de $4.880 en promedio nacional (Agronegocios, julio de 2026)." data-en="UPRA measured four growing areas in Antioquia, Córdoba and Sucre. Look at the last column: a kilo costs COP 409–813 to produce, while the national wholesale average was about COP 4,880 per kilo (Agronegocios, July 2026).">La UPRA midió cuatro zonas productoras de Antioquia, Córdoba y Sucre. Fíjate en la última columna: producir un kilo cuesta entre $409 y $813, y en el mercado mayorista el kilo se movió cerca de $4.880 en promedio nacional (Agronegocios, julio de 2026).</p>
+    <div class="tabla">
+      <table>
+        <thead><tr>
+          <th data-es="Zona" data-en="Area">Zona</th>
+          <th data-es="Sembrar (año 1)" data-en="Planting (year 1)">Sembrar (año 1)</th>
+          <th data-es="Sostener (años 7-8)" data-en="Upkeep (years 7-8)">Sostener (años 7-8)</th>
+          <th data-es="Rinde (t/ha)" data-en="Yield (t/ha)">Rinde (t/ha)</th>
+          <th data-es="Jornales/año" data-en="Workdays/yr">Jornales/año</th>
+          <th data-es="Costo por kilo" data-en="Cost per kilo">Costo por kilo</th>
+        </tr></thead>
+        <tbody>
+          <tr><td>Norte de Urabá (Antioquia)</td><td>$3.746.094</td><td>$4.387.505</td><td>5,4</td><td>88</td><td><b>$813</b></td></tr>
+          <tr><td>Medio Sinú (Córdoba)</td><td>$2.383.300</td><td>$1.718.000</td><td>4,2</td><td>38</td><td><b>$409</b></td></tr>
+          <tr><td>Costanera (Córdoba)</td><td>$5.735.440</td><td>$4.285.336</td><td>5,4</td><td>61</td><td><b>$797</b></td></tr>
+          <tr><td>Golfo de Morrosquillo (Sucre)</td><td>$4.019.633</td><td>$3.724.567</td><td>4,7–6,9</td><td>64</td><td><b>$541–798</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="nota" data-html data-es="<b>Lectura rápida:</b> estos son cultivos tradicionales, que empiezan a cosechar en el año 6 y rinden 4 a 7 toneladas. Córdoba ya reporta fincas cerca de 9 t/ha, y con enano o híbrido, riego y fertilización el rendimiento se multiplica. Ahí es donde aparecen los números del reel." data-en="<b>Quick read:</b> these are traditional plantings that start harvesting in year 6 and yield 4–7 tonnes. Córdoba already reports farms near 9 t/ha, and with dwarf or hybrid palms, irrigation and fertilization the yield multiplies. That is where the reel's numbers come from."><b>Lectura rápida:</b> estos son cultivos tradicionales, que empiezan a cosechar en el año 6 y rinden 4 a 7 toneladas. Córdoba ya reporta fincas cerca de 9 t/ha, y con enano o híbrido, riego y fertilización el rendimiento se multiplica. Ahí es donde aparecen los números del reel.</div>
+  </div>
+</section>
+
+<!-- CÓMO HACER QUE SÍ -->
+<section id="claves">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker" data-es="Lo que el reel no alcanza a decir" data-en="What the reel did not have time to say">Lo que el reel no alcanza a decir</div>
+      <h2 data-es="6 claves para que sí sea excelente" data-en="6 keys to make it truly excellent">6 claves para que sí sea excelente</h2>
+      <p class="lead" data-es="Un buen argumento también muestra los riesgos y cómo se manejan. Quien llega preparado gana." data-en="A strong case also shows the risks and how to handle them. Those who come prepared win.">Un buen argumento también muestra los riesgos y cómo se manejan. Quien llega preparado gana.</p>
+    </div>
+    <div class="claves" id="claves-l"></div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="galeria" id="fotos">
+  <div class="wrap">
+    <div class="kicker" data-es="Fotos reales" data-en="Real photos">Fotos reales</div>
+    <h2 data-es="Así se ve el negocio" data-en="This is what the business looks like">Así se ve el negocio</h2>
+    <div class="fotos" id="galeria"><p class="vacio" data-es="Cargando fotos…" data-en="Loading photos…">Cargando fotos…</p></div>
+  </div>
+</section>
+
+<!-- HOY -->
+<section class="hoy" id="hoy">
+  <div class="wrap">
+    <div class="hoyTop">
+      <div>
+        <div class="kicker" data-es="Hoy en el mundo del coco" data-en="Today in the coconut world">Hoy en el mundo del coco</div>
+        <h2 data-es="Noticias al día" data-en="Up-to-date news">Noticias al día</h2>
+        <div class="estado"><span class="vivo"></span><span data-es="Actualizado:" data-en="Updated:">Actualizado:</span> <b id="hora">—</b></div>
+      </div>
+      <button class="btn verde" id="btnAct" data-es="Actualizar" data-en="Refresh">Actualizar</button>
+    </div>
+    <div class="buscar"><input type="search" id="q" placeholder="Buscar: precio, Córdoba, agua de coco…"></div>
+    <div class="noticias" id="noticias"><p class="estado" data-es="Cargando noticias…" data-en="Loading news…">Cargando noticias…</p></div>
+  </div>
+</section>
+
+<!-- CIERRE -->
+<section class="cierre" id="contacto">
+  <div class="bg" id="cierreBg"></div>
+  <div class="wrap reveal">
+    <div class="kicker" style="color:var(--oro)" data-es="Conclusión" data-en="Bottom line">Conclusión</div>
+    <h2 data-es="Sí: el coco es un negocio excelente. Con números, no con fe." data-en="Yes: coconut is an excellent business. Backed by numbers, not faith.">Sí: el coco es un negocio excelente. Con números, no con fe.</h2>
+    <p data-es="Demanda que el país no alcanza a cubrir, costo por kilo muy por debajo del precio de mercado, una palma que produce por décadas y una región, la nuestra, con suelo y clima para hacerlo. Comparte estas cuentas con quien tenga tierra." data-en="Demand the country cannot meet, a cost per kilo far below market price, a palm that produces for decades, and a region, ours, with the soil and climate for it. Share these numbers with anyone who has land.">Demanda que el país no alcanza a cubrir, costo por kilo muy por debajo del precio de mercado, una palma que produce por décadas y una región, la nuestra, con suelo y clima para hacerlo. Comparte estas cuentas con quien tenga tierra.</p>
+    <div class="btns">
+      <button class="btn oro" id="btnComp" data-es="Compartir la app" data-en="Share the app">Compartir la app</button>
+      <a class="btn claro" id="btnWa" href="#" target="_blank" rel="noopener" data-es="Quiero una app así para mi finca" data-en="I want an app like this for my farm">Quiero una app así para mi finca</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>El Negocio del Coco</b> · <span data-es="Hecho por" data-en="Made by">Hecho por</span> <b>Vibras Positivas HM</b> · Caucasia, Antioquia · WhatsApp 311 770 0431</p>
+    <p style="margin-top:10px" data-es="Fuentes:" data-en="Sources:">Fuentes:</p>
+    <ol>
+      <li><a href="https://upra.gov.co/es-co/Evas_Documentos/01_FicCostCoco_20250226.pdf" target="_blank" rel="noopener">UPRA · Costos de producción de coco (2.º semestre 2024)</a></li>
+      <li><a href="https://www.agronegocios.co/precios/coco" target="_blank" rel="noopener">Agronegocios · Precio del coco en Colombia (jul. 2026)</a></li>
+      <li><a href="https://www.agronegocios.co/agricultura/narino-es-el-departamento-que-lidera-la-siembra-cosecha-y-produccion-de-coco-en-colombia-2779573" target="_blank" rel="noopener">Agronegocios · Producción nacional y demanda (MinAgricultura)</a></li>
+      <li><a href="https://distantreader.org/stacks/journals/agrocol/agrocol-13927.pdf" target="_blank" rel="noopener">Agronomía Colombiana 26(1) 2008 · Coco bajo fertirrigación</a></li>
+      <li><a href="https://www.agronegocios.co/clima/cultivos-en-cercanias-al-mar-3713132" target="_blank" rel="noopener">Agronegocios · Agrosavia: el coco en suelos cerca al mar</a></li>
+      <li><a href="https://www.hsbnoticias.com/?p=341462" target="_blank" rel="noopener">HSB Noticias · Consumo nacional y rendimientos en Córdoba</a></li>
+      <li><a href="https://www.instagram.com/swiner.agro/" target="_blank" rel="noopener">@swiner.agro · Reel «¿Vender 60 millones al año con una hectárea de coco?» (17 nov.)</a></li>
+    </ol>
+    <p style="margin-top:12px" data-es="Las cifras son referencia, no asesoría financiera. Antes de invertir haz análisis de suelo y agua y consulta a un agrónomo de tu zona. Fotos: Wikimedia Commons, con el crédito de cada autor." data-en="Figures are a reference, not financial advice. Before investing, test your soil and water and consult a local agronomist. Photos: Wikimedia Commons, credited to each author.">Las cifras son referencia, no asesoría financiera. Antes de invertir haz análisis de suelo y agua y consulta a un agrónomo de tu zona. Fotos: Wikimedia Commons, con el crédito de cada autor.</p>
+  </div>
+</footer>
+
+<a class="flota" href="#calculadora" data-es="Calcular" data-en="Calculate">Calcular</a>
+
+<script>
+const RAW = "https://raw.githubusercontent.com/haroldco45/negocio-del-coco/main/";
+const URL_APP = "https://negocio-del-coco.netlify.app/";
+const WA = "573117700431";
+let L = localStorage.getItem("coco-lang") || "es";
+let FOTOS = [];
+
+/* ===== Idioma ===== */
+function aplicarIdioma(){
+  document.documentElement.lang = L;
+  document.querySelectorAll("[data-es]").forEach(el=>{
+    const t = el.dataset[L]; if(t==null) return;
+    if(el.hasAttribute("data-html")) el.innerHTML = t; else el.textContent = t;
+  });
+  document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on", b.dataset.l===L));
+  document.getElementById("q").placeholder = L==="es" ? "Buscar: precio, Córdoba, agua de coco…" : "Search: price, Córdoba, coconut water…";
+  pintarArgs(); pintarClaves(); pintarCinta(); calcular(); pintarEscenarios(); pintarGaleria(); pintarHoy();
+  document.getElementById("btnWa").href = "https://wa.me/"+WA+"?text="+encodeURIComponent(L==="es"
+    ? "Hola Harold, vi la app El Negocio del Coco y quiero una app para mi finca o negocio."
+    : "Hi Harold, I saw the Coconut Business app and I'd like an app for my farm or business.");
+}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem("coco-lang",L)}catch(e){};aplicarIdioma()});
+
+const fmt = n => "$" + Math.round(n).toLocaleString("es-CO");
+const fmtM = n => (n<0?"-":"") + "$" + (Math.abs(n)/1e6).toLocaleString("es-CO",{maximumFractionDigits:1}) + (L==="es"?" M":" M");
+const num = n => Math.round(n).toLocaleString("es-CO");
+
+/* ===== Cinta ===== */
+function pintarCinta(){
+  const items = L==="es" ? [
+    ["22.500","cocos al año por hectárea tecnificada"],["$409","cuesta producir un kilo en el Medio Sinú (UPRA)"],
+    ["$4.880","precio mayorista promedio del kilo (jul. 2026)"],["20 %","del coco que consume Colombia se importa"],
+    ["~160","cocos por palma con fertirriego"],["9 t/ha","rendimientos reportados en Córdoba"],["Décadas","de producción de una misma palma"]
+  ] : [
+    ["22,500","coconuts per high-tech hectare per year"],["COP 409","cost to produce a kilo in Medio Sinú (UPRA)"],
+    ["COP 4,880","average wholesale price per kilo (Jul 2026)"],["20%","of Colombia's coconut is imported"],
+    ["~160","coconuts per palm with fertigation"],["9 t/ha","yields reported in Córdoba"],["Decades","of output from the same palm"]
+  ];
+  const h = items.map(([a,b])=>`<span><b>${a}</b> ${b}</span>`).join("");
+  document.getElementById("cinta").innerHTML = h + h;
+}
+
+/* ===== Argumentos ===== */
+const ARGS = [
+  {big:"80 %", es:["El país no se autoabastece","La producción nacional cubre cerca del 80 % de la demanda; el otro 20 % se importa, en parte de contrabando desde Venezuela y Panamá. Hay mercado esperando.","MinAgricultura vía Agronegocios"], en:["Colombia can't supply itself","Domestic output covers about 80% of demand; the other 20% is imported, partly smuggled from Venezuela and Panama. The market is waiting.","MinAgricultura via Agronegocios"]},
+  {big:"$4.880", es:["Precio de mercado alto","El kilo de coco promedió unos $4.880 en el mercado mayorista nacional en julio de 2026; en Córdoba, cerca de $5.089.","Agronegocios, precios del agro"], en:["Strong market price","Coconut averaged about COP 4,880/kg in national wholesale markets in July 2026; around COP 5,089 in Córdoba.","Agronegocios agro prices"]},
+  {big:"$409", es:["Costo bajo por kilo","Producir un kilo cuesta entre $409 y $813 según la zona. La distancia entre costo y precio es el margen del negocio.","UPRA 2024"], en:["Low cost per kilo","Producing a kilo costs COP 409–813 depending on the area. The gap between cost and price is the business margin.","UPRA 2024"]},
+  {big:"160", es:["La meta del reel es alcanzable","Con riego y fertilización con nitrógeno y potasio se reportan cerca de 160 cocos por palma al año: más que los 150 del reel.","Agronomía Colombiana, 2008"], en:["The reel's target is reachable","With irrigation plus nitrogen and potassium fertilization, about 160 coconuts per palm per year have been reported: more than the reel's 150.","Agronomía Colombiana, 2008"]},
+  {big:"Caribe", es:["Hecho para nuestra tierra","Aguanta calor, humedad alta y suelos salinos: Agrosavia lo señala como uno de los cultivos que mejor se ajusta a la costa.","Agrosavia vía Agronegocios"], en:["Built for our land","It tolerates heat, high humidity and saline soils: Agrosavia calls it one of the crops best suited to the coast.","Agrosavia via Agronegocios"]},
+  {big:"$1,7 M", es:["Sostenerlo es barato","En el Medio Sinú, mantener una hectárea en plena producción cuesta unos $1,7 millones al año; en la zona más cara, $4,4 millones.","UPRA 2024"], en:["Cheap to maintain","In Medio Sinú, a hectare in full production costs about COP 1.7 million a year to keep; COP 4.4 million in the priciest area.","UPRA 2024"]},
+  {big:"88", es:["Genera empleo en el campo","Una hectárea en producción pide entre 38 y 88 jornales al año: trabajo fijo para la vereda.","UPRA 2024"], en:["Creates rural jobs","A producing hectare needs 38 to 88 workdays a year: steady work for the community.","UPRA 2024"]},
+  {big:"+1", es:["Se suma a lo que ya tienes","Quien tiene ganado o palma puede sumar coco en una parte de la finca y diversificar ingresos con un producto que se vende fresco, como agua, pulpa o aceite.","Planteamiento del reel"], en:["Adds to what you already have","Cattle or oil-palm farmers can add coconut on part of the land and diversify income with a product sold fresh, as water, meat or oil.","The reel's own pitch"]}
+];
+function fotoUrl(i){ if(!FOTOS.length) return ""; const f = FOTOS[i % FOTOS.length]; return RAW + f.archivo; }
+function pintarArgs(){
+  document.getElementById("args").innerHTML = ARGS.map((a,i)=>{
+    const [t,p,s] = a[L]; const u = fotoUrl(i+1);
+    return `<article class="arg reveal"><div class="foto" ${u?`style="background-image:url('${u}')"`:""}></div>
+      <div class="tx"><div class="big">${a.big}</div><h3>${t}</h3><p>${p}</p><span class="src">${L==="es"?"Fuente":"Source"}: ${s}</span></div></article>`;
+  }).join("");
+  observar();
+}
+
+/* ===== Claves ===== */
+const CLAVES = {
+  es:[["Paciencia de 3 a 6 años","El alto tradicional empieza en el año 6; el enano y los híbridos, antes. Siembra algo de ciclo corto entre calles mientras tanto."],
+      ["Semilla certificada","La diferencia entre 30 y 150 cocos por palma empieza en el vivero. Compra material de origen conocido."],
+      ["Agua y nutrición","Los 150-160 cocos salen con riego y fertilización. Sin eso, cuenta con mucho menos."],
+      ["Sanidad","Vigila el picudo y el anillo rojo desde el primer día; una palma enferma contagia el lote."],
+      ["Comprador antes de sembrar","Precio de plaza no es precio de finca. Amarra comprador: agua de coco, plazas, hoteles, procesadoras."],
+      ["Valor agregado","Agua envasada, pulpa, aceite o artesanías multiplican lo que vale cada coco."]],
+  en:[["3 to 6 years of patience","Traditional tall palms start in year 6; dwarf and hybrids earlier. Grow short-cycle crops between rows meanwhile."],
+      ["Certified seedlings","The gap between 30 and 150 coconuts per palm starts in the nursery. Buy from known sources."],
+      ["Water and nutrition","150-160 coconuts come with irrigation and fertilization. Without them, expect far less."],
+      ["Plant health","Watch for palm weevil and red ring from day one; a sick palm infects the block."],
+      ["Buyer before planting","Market price is not farm-gate price. Secure buyers: coconut water, markets, hotels, processors."],
+      ["Added value","Bottled water, meat, oil or crafts multiply what each coconut is worth."]]
+};
+function pintarClaves(){
+  document.getElementById("claves-l").innerHTML = CLAVES[L].map((c,i)=>`<div class="clave reveal"><div class="n">${String(i+1).padStart(2,"0")}</div><h3>${c[0]}</h3><p>${c[1]}</p></div>`).join("");
+  observar();
+}
+
+/* ===== Calculadora ===== */
+const $ = id => document.getElementById(id);
+const PRESETS = {
+  trad:{pal:143,coc:30,pre:1500,cos:4400000,est:5750000,var:"6"},
+  mejo:{pal:150,coc:80,pre:1500,cos:4400000,est:5750000,var:"4"},
+  tecn:{pal:150,coc:150,pre:1500,cos:4400000,est:5750000,var:"4"}
+};
+function modelo(p){
+  const cocos = p.ha*p.pal*p.coc, venta = cocos*p.pre, costos = p.ha*p.cos, util = venta-costos;
+  const ini = +p.var, flujo=[]; let acum=0, pay=null;
+  for(let y=1;y<=10;y++){
+    let ing=0, cst;
+    if(y===1) cst = p.ha*p.est;
+    else if(y<ini) cst = p.ha*p.cos*0.45;
+    else { const f = y===ini?0.3:y===ini+1?0.6:1; ing = venta*f; cst = p.ha*p.cos*(0.6+0.4*f); }
+    acum += ing-cst; flujo.push(acum);
+    if(pay===null && acum>=0 && y>1) pay=y;
+  }
+  return {cocos,venta,costos,util,margen:venta?util/venta:0,unit:cocos?costos/cocos:0,flujo,pay,acum};
+}
+function leer(){ return {ha:+$("ha").value,pal:+$("pal").value,coc:+$("coc").value,pre:+$("pre").value,cos:+$("cos").value,est:+$("est").value,var:$("var").value}; }
+function calcular(){
+  const p = leer(), r = modelo(p);
+  $("oHa").textContent = p.ha.toLocaleString("es-CO") + " ha";
+  $("oPal").textContent = p.pal; $("oCoc").textContent = p.coc;
+  $("oPre").textContent = fmt(p.pre); $("oCos").textContent = fmtM(p.cos); $("oEst").textContent = fmtM(p.est);
+  $("rUtil").textContent = fmtM(r.util); $("rUtilBox").classList.toggle("mal", r.util<0);
+  $("rCocos").textContent = num(r.cocos); $("rVenta").textContent = fmtM(r.venta); $("rCostos").textContent = fmtM(r.costos);
+  $("rMargen").textContent = Math.round(r.margen*100)+" %"; $("rUnit").textContent = fmt(r.unit);
+  $("rPay").textContent = r.pay ? (L==="es"?"año "+r.pay:"year "+r.pay) : (L==="es"?"más de 10 años":"over 10 years");
+  $("r10").textContent = fmtM(r.acum);
+  dibujar(r.flujo);
+}
+function dibujar(f){
+  const c=$("graf"), x=c.getContext("2d"), W=c.width, H=c.height, pad=46;
+  x.clearRect(0,0,W,H);
+  const mx=Math.max(...f,0), mn=Math.min(...f,0), rango=(mx-mn)||1;
+  const y0 = pad/2 + (mx/rango)*(H-pad*1.4);
+  x.strokeStyle="rgba(255,255,255,.35)"; x.beginPath(); x.moveTo(30,y0); x.lineTo(W-10,y0); x.stroke();
+  const bw=(W-60)/10;
+  f.forEach((v,i)=>{
+    const h=(v/rango)*(H-pad*1.4), xx=40+i*bw;
+    x.fillStyle = v<0 ? "#d0583f" : "#8cc63f";
+    x.fillRect(xx, v<0?y0:y0-h, bw*0.7, Math.abs(h));
+    x.fillStyle="#cfe0c4"; x.font="600 20px Inter"; x.textAlign="center";
+    x.fillText((L==="es"?"A":"Y")+(i+1), xx+bw*0.35, H-8);
+    if(i===9||i===f.findIndex(z=>z>=0)){ x.fillStyle="#fff"; x.font="800 20px Inter"; x.fillText(fmtM(v), xx+bw*0.35, v<0?y0+Math.abs(h)+22:y0-h-8); }
+  });
+}
+["ha","pal","coc","pre","cos","est","var"].forEach(id=>$(id).addEventListener("input",()=>{document.querySelectorAll("#presets button").forEach(b=>b.classList.remove("on"));calcular()}));
+document.querySelectorAll("#presets button").forEach(b=>b.onclick=()=>{
+  const p=PRESETS[b.dataset.p]; Object.entries(p).forEach(([k,v])=>$(k).value=v);
+  document.querySelectorAll("#presets button").forEach(z=>z.classList.toggle("on",z===b)); calcular();
+});
+$("compCalc").onclick=()=>{
+  const p=leer(), r=modelo(p);
+  const t = L==="es"
+    ? `Mis cuentas del coco (${p.ha} ha):\n${num(r.cocos)} cocos al año a ${fmt(p.pre)}\nVenta bruta: ${fmtM(r.venta)}\nCostos: ${fmtM(r.costos)}\nMe queda limpio: ${fmtM(r.util)} al año\nGanancia en 10 años: ${fmtM(r.acum)}\n\nHaz las tuyas: ${URL_APP}`
+    : `My coconut numbers (${p.ha} ha):\n${num(r.cocos)} coconuts/year at ${fmt(p.pre)}\nGross: ${fmtM(r.venta)}\nCosts: ${fmtM(r.costos)}\nNet: ${fmtM(r.util)} per year\n10-year profit: ${fmtM(r.acum)}\n\nRun yours: ${URL_APP}`;
+  window.open("https://wa.me/?text="+encodeURIComponent(t),"_blank");
+};
+
+/* ===== Escenarios ===== */
+function pintarEscenarios(){
+  const E=[["trad",L==="es"?"Tradicional":"Traditional",L==="es"?"Alto, sin riego: ~5,4 t/ha como mide la UPRA (unos 30 cocos por palma, si cada coco pesa ~1,2 kg)":"Tall, rainfed: ~5.4 t/ha as UPRA measures (about 30 coconuts per palm, assuming ~1.2 kg each)"],
+           ["mejo",L==="es"?"Mejorado":"Improved",L==="es"?"Semilla buena, fertilización y sanidad: 80 cocos por palma":"Good seedlings, fertilization and plant health: 80 coconuts per palm"],
+           ["tecn",L==="es"?"Tecnificado":"High-tech",L==="es"?"Enano o híbrido con riego: 150 cocos por palma, la cuenta del reel":"Dwarf or hybrid with irrigation: 150 coconuts per palm, the reel's math"]];
+  const rs = E.map(([k])=>modelo({...PRESETS[k],ha:1})); const max=Math.max(...rs.map(r=>r.util));
+  document.getElementById("esc").innerHTML = E.map(([k,t,s],i)=>{ const r=rs[i];
+    return `<div class="e ${k==="tecn"?"estrella":""} reveal"><h3>${t}</h3><p class="sub">${s}</p><dl>
+      <dt>${L==="es"?"Cocos al año":"Coconuts/year"}</dt><dd>${num(r.cocos)}</dd>
+      <dt>${L==="es"?"Venta bruta":"Gross sales"}</dt><dd>${fmtM(r.venta)}</dd>
+      <dt>${L==="es"?"Costos":"Costs"}</dt><dd>${fmtM(r.costos)}</dd>
+      <dt>${L==="es"?"Margen":"Margin"}</dt><dd>${Math.round(r.margen*100)} %</dd></dl>
+      <div class="util">${fmtM(r.util)} <small style="font:600 .8rem Inter;color:var(--gris)">${L==="es"?"limpios al año":"net per year"}</small></div>
+      <div class="barra"><i data-w="${Math.max(4,r.util/max*100)}"></i></div></div>`; }).join("");
+  observar();
+}
+
+/* ===== Animaciones ===== */
+let io;
+function observar(){
+  if(!io) io = new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting) return;
+    const t=e.target; t.classList.add("in");
+    t.querySelectorAll(".barra i").forEach(b=>b.style.width=b.dataset.w+"%");
+    t.querySelectorAll(".cuenta").forEach(contar);
+    io.unobserve(t); }),{threshold:.15});
+  document.querySelectorAll(".reveal:not(.in)").forEach(el=>io.observe(el));
+}
+function contar(el){
+  if(el.dataset.ok) return; el.dataset.ok=1;
+  const n=+el.dataset.n, dec=el.dataset.m?2:0, t0=performance.now();
+  (function paso(t){ const k=Math.min(1,(t-t0)/1400), v=n*(1-Math.pow(1-k,3));
+    el.textContent = (el.dataset.m?"$":"") + v.toLocaleString("es-CO",{minimumFractionDigits:dec,maximumFractionDigits:dec});
+    if(k<1) requestAnimationFrame(paso); })(t0);
+}
+window.addEventListener("scroll",()=>$("top").classList.toggle("solid",scrollY>40),{passive:true});
+
+/* ===== Fotos reales (robot) ===== */
+async function cargarFotos(){
+  try{
+    const r = await fetch("data/fotos.json?ts="+Date.now(),{cache:"no-store"});
+    if(!r.ok) throw 0; FOTOS = (await r.json()).fotos || [];
+  }catch(e){ FOTOS=[]; }
+  if(FOTOS.length){
+    const h=new Image(); h.onload=()=>{ $("heroBg").style.backgroundImage=`url('${h.src}')`; $("heroBg").classList.add("on"); };
+    h.src = RAW + FOTOS[0].archivo;
+    $("heroCred").textContent = (L==="es"?"Foto: ":"Photo: ") + FOTOS[0].autor + " · " + FOTOS[0].licencia;
+    $("cierreBg").style.backgroundImage = `url('${RAW + FOTOS[FOTOS.length>2?2:0].archivo}')`;
+  }
+  pintarArgs(); pintarGaleria();
+}
+function pintarGaleria(){
+  const g=$("galeria");
+  if(!FOTOS.length){ g.innerHTML = `<p class="vacio">${L==="es"?"Las fotos llegan en unos minutos, en cuanto el robot las traiga.":"Photos will arrive in a few minutes, once the robot fetches them."}</p>`; return; }
+  g.innerHTML = FOTOS.map(f=>`<figure><a href="${f.pagina}" target="_blank" rel="noopener"><img loading="lazy" src="${RAW+f.archivo}" alt="${(f.descripcion||f.tema).replace(/"/g,"")}"></a><figcaption>${f.autor} · ${f.licencia}</figcaption></figure>`).join("");
+}
+
+/* ===== Hoy: noticias del robot ===== */
+let HOY = null;
+async function cargarHoy(){
+  $("hora").textContent = L==="es"?"buscando…":"fetching…";
+  try{
+    const r = await fetch("data/hoy.json?ts="+Date.now(),{cache:"no-store"});
+    if(!r.ok) throw 0; HOY = await r.json();
+  }catch(e){}
+  pintarHoy();
+}
+function pintarHoy(){
+  const box=$("noticias");
+  if(!HOY){ $("hora").textContent="—"; box.innerHTML=`<p class="estado">${L==="es"?"El robot trae las primeras noticias en unos minutos.":"The robot will bring the first news in a few minutes."}</p>`; return; }
+  $("hora").textContent = new Date(HOY.actualizado).toLocaleString(L==="es"?"es-CO":"en-US",{timeZone:"America/Bogota",dateStyle:"medium",timeStyle:"short"}) + " (hora Colombia)";
+  const q=$("q").value.trim().toLowerCase();
+  const lista=(HOY.noticias||[]).filter(n=>!q || (n.titulo+" "+n.fuente+" "+n.tema).toLowerCase().includes(q));
+  const ahora=Date.now();
+  box.innerHTML = lista.length ? lista.map(n=>{
+    const nuevo = ahora-new Date(n.fecha).getTime() < 864e5;
+    const f = new Date(n.fecha).toLocaleDateString(L==="es"?"es-CO":"en-US",{timeZone:"America/Bogota",day:"numeric",month:"short"});
+    return `<a class="not ${nuevo?"nuevo":""}" href="${n.enlace}" target="_blank" rel="noopener"><div class="meta">${nuevo?(L==="es"?"Hoy · ":"Today · "):""}${f} · ${n.fuente||""} · ${n.idioma.toUpperCase()}</div><h3>${n.titulo}</h3></a>`;
+  }).join("") : `<p class="estado">${L==="es"?"Sin resultados para esa búsqueda.":"No results for that search."}</p>`;
+}
+$("btnAct").onclick=()=>{cargarHoy();cargarFotos()};
+$("q").addEventListener("input",pintarHoy);
+document.addEventListener("visibilitychange",()=>{ if(!document.hidden) cargarHoy(); });
+
+/* ===== Compartir ===== */
+$("btnComp").onclick=async()=>{
+  const t = L==="es" ? "¿60 millones al año con una hectárea de coco? Mira las cuentas con costos oficiales y haz las tuyas:" : "COP 60 million a year from one hectare of coconut? See the numbers with official costs and run yours:";
+  if(navigator.share){ try{ await navigator.share({title:"El Negocio del Coco",text:t,url:URL_APP}); return; }catch(e){} }
+  window.open("https://wa.me/?text="+encodeURIComponent(t+" "+URL_APP),"_blank");
+};
+
+if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+aplicarIdioma(); cargarFotos(); cargarHoy();
+</script>
+</body>
+</html>
