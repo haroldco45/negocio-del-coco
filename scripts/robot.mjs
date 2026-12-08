@@ -15,6 +15,7 @@ const BUSQUEDAS = [
 ];
 
 const FOTOS = [
+  "coconut farm",
   "coconut plantation",
   "coconut palms with fruits",
   "green coconuts bunch",
@@ -61,7 +62,8 @@ async function buscarFotos(q) {
       licencia: limpiar(m.LicenseShortName?.value || ""), descripcion: limpiar(m.ImageDescription?.value || "").slice(0, 160)
     };
   }).filter(f => f.thumb && /jpe?g/i.test(f.mime || "") && f.ancho >= 1000 && f.ancho > f.alto * 1.1
-    && /(CC|Public domain|PD)/i.test(f.licencia) && !/map|logo|diagram|drawing|stamp/i.test(f.titulo));
+    && /(CC|Public domain|PD)/i.test(f.licencia) && /coconut|cocos|coco\b|cocotero|coqueiro|kelapa/i.test(f.titulo)
+    && !/map|logo|diagram|drawing|stamp|copra|coprah|oil|crab|cake|curry|salan|recipe/i.test(f.titulo));
 }
 
 async function bajar(url, destino) {
@@ -80,7 +82,9 @@ for (const b of BUSQUEDAS) {
 if (todas.length) {
   const vistos = new Set();
   salida.noticias = todas
-    .filter(n => n.titulo && !vistos.has(n.titulo.toLowerCase()) && vistos.add(n.titulo.toLowerCase()))
+    .filter(n => n.titulo && /\bcocos?\b|cocoteros?|coconuts?|copra|agua de coco/i.test(n.titulo)
+      && !/chanel|tipo de cambio|exchange rate|BRL|crypto|token|gauff|coco jones|coco bandicoot|cóctel|cocktail|receta|recipe/i.test(n.titulo)
+      && !vistos.has(n.titulo.toLowerCase()) && vistos.add(n.titulo.toLowerCase()))
     .sort((a, b) => b.fecha.localeCompare(a.fecha))
     .slice(0, 30);
 }
@@ -89,9 +93,10 @@ console.log(`Noticias listas ${salida.actualizado}: ${salida.noticias.length}`);
 
 // ---------- Fotos reales (semanal) ----------
 const fotosPrev = existsSync("data/fotos.json") ? JSON.parse(readFileSync("data/fotos.json", "utf8")) : null;
-const viejas = !fotosPrev || (Date.now() - new Date(fotosPrev.fecha).getTime()) > 7 * 864e5 || process.env.FORZAR_FOTOS === "1";
+const viejas = !fotosPrev || fotosPrev.v !== 2 || (Date.now() - new Date(fotosPrev.fecha).getTime()) > 7 * 864e5 || process.env.FORZAR_FOTOS === "1";
 if (viejas) {
   mkdirSync("img/fotos", { recursive: true });
+  try { execSync("rm -f img/fotos/coco-*.jpg img/fotos/og-coco.jpg", { shell: "/bin/bash" }); } catch {}
   const elegidas = []; const usados = new Set();
   for (const q of FOTOS) {
     try {
@@ -106,11 +111,13 @@ if (viejas) {
     } catch (e) { console.error("Fotos:", q, e.message); }
   }
   if (elegidas.length) {
+    try { execSync("command -v convert || (sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick)", { shell: "/bin/bash", stdio: "inherit" }); } catch (e) { console.error("apt:", e.message); }
     try {
       execSync(`convert "${elegidas[0].archivo}" -resize 1200x630^ -gravity center -extent 1200x630 -quality 82 img/fotos/og-coco.jpg`);
       execSync(`for f in img/fotos/coco-*.jpg; do mogrify -resize 1600x1600\\> -quality 80 "$f"; done`, { shell: "/bin/bash" });
     } catch (e) { console.error("ImageMagick:", e.message); }
-    writeFileSync("data/fotos.json", JSON.stringify({ fecha: new Date().toISOString(), fotos: elegidas }, null, 2));
+    if (!existsSync("img/fotos/og-coco.jpg")) { try { writeFileSync("img/fotos/og-coco.jpg", readFileSync(elegidas[0].archivo)); } catch {} }
+    writeFileSync("data/fotos.json", JSON.stringify({ v: 2, fecha: new Date().toISOString(), fotos: elegidas }, null, 2));
     console.log(`Fotos reales: ${elegidas.length}`);
   }
 }
