@@ -1,22 +1,6 @@
 {
-  "actualizado": "2026-12-08T05:50:15-05:00",
+  "actualizado": "2026-12-08T05:53:16-05:00",
   "noticias": [
-    {
-      "titulo": "1 BRL a COCO - de real brasileño a coco Tipo de cambio en vivo",
-      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUlRlZDB3ZWVUOHFtbUF1NmlnblVPbUdCOGVrWll0c0h5ekRtMGNNLTJUVGtFeGo2RGUyU0JTQnloTDVGZEg3d0lCaGl0SmUyWldtVFJQdnVONzNkSmlVNWtKMTB3ZTV0WTFzX29hd1R0Tk5oWnc3aU5xZng1TW96a0xrbTlxWmFHZjlHOQ?oc=5",
-      "fuente": "Bleap",
-      "fecha": "2026-12-08T07:21:03.000Z",
-      "tema": "precio del coco",
-      "idioma": "es"
-    },
-    {
-      "titulo": "5 recetas de cócteles fáciles y sin alcohol para compartir en familia este Día de Velitas",
-      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPenpTTnM3Q2ZRcTNES3ZabVVnRFQ0aVZWTFZZaDJrbzMwbUtkejhZbHhjT2tINDJOYTRLNTM5V0dYemw3NFlhdERaU3pCZmhmQThBNGYzTzl2ellORExqRXFhemRUaER0N09GWkg3SjB4NEZLLUNoZ21uZ3B5T21nN1QzcjdEMktGcDZxTnI4cGpiZ2YybG9xUE5WZlRNOGFtVVdwVGhrUm5PVUJqRTlHTm1lc2gyV3dpUnpmRTduZE9lOUNyQzBBOFZubG9qam5ENVQtcA?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "fecha": "2026-12-07T20:56:12.000Z",
-      "tema": "agua de coco Colombia",
-      "idioma": "es"
-    },
     {
       "titulo": "Easing Copra Prices Bring Fresh Hope for Coconut Oil Buyers and Manufacturers",
       "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWlN4S3J2Q0dudDJESlNWUmIyYWJGMmp2YVpYR3RCeTZNano2ZTlPcjJFWkVvTEVkUlRIbndBS0ItbTJfT1o3RnVYcDlMRjhwWG9HMGgtMUNiNDd2VjRIeUN6ZjZLOTczVFJmLVlpZnZOU0UtbmNSdGVsamhua0Fhd2ZldDVnZFhPTXVEWlg5Vk9ZN2I4ZG9PN2FCbmNQOTV1MncybGFjb0NidVVMakNGamRmTVFtd3l5Y3c?oc=5",
@@ -24,30 +8,6 @@
       "fecha": "2026-12-07T14:29:05.000Z",
       "tema": "coconut market prices",
       "idioma": "en"
-    },
-    {
-      "titulo": "Coco Chanel: “Puedes ser guapísima a los 30, encantadora a los 40 e irresistible el resto de tu vida”",
-      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSGZHc1JzdXR2V0RFMXJMVG9keWg0ckd6ckx1eFVLekxOTmYxX1Q2N0N5ZGUtSlhrWjc0QzhUMnZuNW9qTHJDZ2dhV2VlWlR6ZDF1Y1RvWC1yT1A1NVV1cEdELW44WE05N0F5Sm96Mm00X2NxYmJrdjl5T0lZTXlXNlNJZkFoMkdQSTJuLWlsVW1YUVI4VTRqczdUNnhwZXZZaGFoMjNMRlZUR0hwWkdNTUJLZ0UzUk83NE5JZm9Nd3hHNlFXcTNvWHdB?oc=5",
-      "fuente": "Lecturas",
-      "fecha": "2026-12-07T05:10:00.000Z",
-      "tema": "precio del coco",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Una Navidad sin musgo ni derroche: cómo celebrar cuidando el territorio",
-      "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HZ2Yyb0tEOWNfWHNla1hfMWVzVnBfT0NZdWdkbTQxYUxiZThLcWhKdkNsOTF4dDZNaHJDckw5QkNaOFBZSWRPR3g3VTZtWnRrYzBhbXNRVGhQZXdwY2FoRg?oc=5",
-      "fuente": "Entreojos.co",
-      "fecha": "2026-12-06T13:59:28.000Z",
-      "tema": "agua de coco Colombia",
-      "idioma": "es"
-    },
-    {
-      "titulo": "‘El objetivo es convertir al campo colombiano en una potencia productiva y exportadora’ / Artículo de Indalecio Dangond, ministro de Agricultura",
-      "enlace": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOM1ZEZnYtZHB3ZWhXZ2dYT0VqWS1YWEpUWXNmVlRlTnk5aEtkZGI0VnBuVnRMdFRnSG9yRUFFUmJyUnd4MFJaUFpCT3hYdXJiNnQzZ1Q5NkV0MDc3QjBFM05qTHl3eWNNcGc4ZXU3SEphOGtaRjNISW43Y0txVmlkQzJDd0VMZ0xkOFUxSklpY09UY2N2SE9RMnNfX0lJQmtubktDS2NURzV3YklZM1R2QmNOMjFJdXpDbEt4Z0VNN1F4NHFEOHlabGZEUGUxak44MGVEVFJYLWcxLTVtR3dpTEIwb1dGWUItV0xaZ082Mzh2WVJzWHRDbWlnZlhIT19adTBvZTRKamxmVlhqUmpjcVJBUjF0Vnkzc1HSAZ8CQVVfeXFMTXVrd2tQLXVBUU5wS1F1UzM5QUxrNXRhSW1lSENPamxUeWZBNDY4VGFiekNzYzlrcVFIWDhrTFhMNDNhR1BmQjVnSV9mV05oclFITFI1NkE3V2V2b05PS0xTUGsyMDR3ZEJsaW9udVVsRG9BSVRndlJld1dTajNublF6Y21GbWU5ekdWNkFwV0NzTnhxRlJPcnhqdC1CTFVBcnNMSjFBUDFFZFJqN19TTlF1Y0hqREx4bXJpOU1UTjFRbnF6NmVBanl0aG1MZGhJdUtoVlNUOE5nT2d6TWdSeUd2YXJkQXYyRzRSaThvT0Q0MmFLZS15S1RXMzhLZ1JfQ1ZuSF9VZGYwRlpBSmVoNG9OWXl0VDVuTEszMEdnUGc?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-12-06T03:01:00.000Z",
-      "tema": "cultivo de coco Colombia",
-      "idioma": "es"
     },
     {
       "titulo": "The monkeys paying the price for Thailand's coconuts",
@@ -74,14 +34,6 @@
       "idioma": "en"
     },
     {
-      "titulo": "Coconut Water Uzbekistan Suppliers, Manufacturers & Prices | Market Overview 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10MEZ1UXVFSUs0bFZ5bUVRRkJEMHNnOWdBc2o3UTQ0TEJBU3NYaDlZekdSZE5oRWEzWjNFZHd5UDN2WEpJMmJ3cEZEM1JZUnhQSHczMm5KMG1lTEV3WklRMzN4TjVlZw?oc=5",
-      "fuente": "Tridge",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "tema": "coconut water demand",
-      "idioma": "en"
-    },
-    {
       "titulo": "PETA demands a ban on Thai coconut milk over monkey labour",
       "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFJyNnYtbGdVdDNmT1ZuUmdjQUNZdE5MZUJRWEM5UldxYjg0OXdzaEdKQmotY3ZhRVlWNDB2MVRoQnhFWTNLN1JnSkR1cGxlM3pUVWNIRzVRSjhfR25SWjdydllpTk1wT2RLaTJTeFk5TnNxdkxGSGZyMUVPcURTX1Y2S0c3TDNXMEVHNkswNkNULWNEcTJ4SGpVQnlSUzIzb2FJZE5OT29KMjdScHl1YkgycElMUjE1?oc=5",
       "fuente": "Around Prague",
@@ -98,35 +50,19 @@
       "idioma": "es"
     },
     {
-      "titulo": "Jóvenes denunciaron que les cobraron $50.000 por una limonada en Cartagena: “Nos vieron cara de gringas”",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNekpGbjZKTnc1WXlOcDF1MUZjU1ZXWWdvXzhndjlPbFVTUjZjTGMwdU1yc0ZoUnBQXzc4eU5fMFlzekhCNE9SX2xXa3RpczFUTnRUcS1yUVZNN2NSOVA5VlVuNWZxQms4VXptSXNGYjYwRFVFVkhBamlVYk5FM0VxRkRwMGxQdUloOXFrd3l1TFVYZncxUnFOR1NXUzB0dUF4di1wSjdNUkZzcDQ4Z2xCQm9ZRlhHNDNlNnd1akRxT0xoQWpNVEYtUktXU3JCM2FyRUV0bHh4Um1KVXBt0gH3AUFVX3lxTFBnck14N0R3OVo2N2ZuckU4RmN0c3hMUS1kVmZucTVSaUU3M1FjRmk3UFNrMGJ4ak5FNjluaUpvNXZRX0FiR2xiYmpwblZlWm9GcEZKRHhlclkwOGxNTlRjU21NZjR4djNWUExzNF9oOGhYeUNFM1RqMndYa0s3cHhLRkRscXlYaTBLU0VPWUZYQ3c5M2Y5WTdZbC1HN0JXMVJySlZlazV6YVNPemZ0Mmk1N2RzNEc3ODJodmE3Y1dNYkpNV01LN1ZSUERLSThRN0c2ZGQ0c3QxOEw2NFFLZ2lhYWZhRk1ZMGtSUk9qR242NUlaVmZXNEE?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-01T12:09:16.000Z",
-      "tema": "precio del coco",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Alerta en reconocida playa colombiana por creciente; hay preocupación en inicio de diciembre",
-      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM0ZHdXBRVUcyMlpWQ3d1clpDSDctUlNBTlR4dlZFN3p1bE8xQ2FzakN5bm5UOW9fYmNBOHF6b2NQNDJHeGtENWpyeVJheTl5OENNUEFiaHk4N0lvUXdBUTNMdm1nRzdId2ZfbGhUSW1HY2RmYmNOXzBqcDdsejF2Yk1ndVdtLUpqSENxTlRsRkdNMlQ1RTgtWVhLc9IBoAFBVV95cUxQWmZiRUFnZHhxTkQ2dTlkOTlGOWNxbDVSQ0VJWnVpSmRLWnc4RVAyQzJ3SjBmdFZWU2Q4dGxWR1lzQ3VyRjN0R28xMUFkQ2FzRXVKV1JUNWJvSEM1UFg2dzlrTkc3bmFCQkNGNVY0aEg4UnRKUUJOSUZaWTBfQVdLc0RqaUtuTk9yb0o2WnlWQUNJWkpZZDVVLWc3UEY2N2Iy?oc=5",
-      "fuente": "Pulzo",
-      "fecha": "2026-12-01T06:34:08.000Z",
-      "tema": "agua de coco Colombia",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Ola promociona Alagoas con vuelos desde Córdoba y Rosario",
-      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVF82N2tJV2MwaFhQcHJLNllaaVphZnpIOTNwRXdFT2E0WU5qRWJyeUI2bDUxNDRNLTNlVXhkWms2QjdOeHRPRzl2UDdBR2dzcmZGQ0ZGOGZVRmdoLWZVTDR5S25ncWRmZGwtRmR1dWI5ZW1VT0FZTWdyVXd4UjVkOFVPSm1WZjBxUGVFd0FGMjFSVUw0V0ZCdnhLT2s?oc=5",
-      "fuente": "Report News",
-      "fecha": "2026-12-01T03:00:00.000Z",
-      "tema": "cocoteros Córdoba OR Sucre OR Urabá OR Tumaco",
-      "idioma": "es"
-    },
-    {
       "titulo": "Fresh Coconut Nepal Suppliers, Trade & Prices | Market Overview 2026",
       "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtN0tIT2VJWHJ1dE41Y21ERnByX2I2dWhaM0Nad2xlVXRpXy1zNUJkS0tJQ0EybjJfWURlMUJBOVlHenBmTVpKZGZHRGxVZ0JlSlpvTnlVZ2VCWnNDdEdSak0wTkZ2QQ?oc=5",
       "fuente": "Tridge",
       "fecha": "2026-11-29T08:00:00.000Z",
       "tema": "coconut market prices",
+      "idioma": "en"
+    },
+    {
+      "titulo": "Coconut Water Mauritius Prices & Trade Data | Market Overview 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXMFI1S1lDMHVuR1F3dDlRUXAxNEh3NHc3bEJRa1BlVVlQRDlBcU90WmpYSU5mTGFXOFdNVFBDZDB2el80ZUI1d0V3Zks4cHpxSWRnalFUUVhJOGprN2JoalJDbm9Cdw?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-11-29T08:00:00.000Z",
+      "tema": "coconut water demand",
       "idioma": "en"
     },
     {
@@ -170,26 +106,18 @@
       "idioma": "es"
     },
     {
-      "titulo": "Evaluación agroeconómica comparativa de sustratos en cultivo hidropónico de tomate bajo invernadero: eficiencia hídrica y rentabilidad de la perlita en comparación con la fibra de coco en dos ciclos de cultivo",
-      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd3pxWDlkamIzNHJnV2ppVm05SHhzSlJRNFpES0NjWXpMdnlDVGgyaVo2aVNaZ0NrTWNSb1BTeE1fMU1FRWlReEM2TkZmcEVFcmNZang3MGtBUE14dGotNlpxRzRqeXRGenJ3VEZpamtWMUtiM2hvdWl2UXJaX0J4WXU2dXFHLWR1MVVoY1BmblNOeVhoS0xTRDZqY0VnRENwSDhFWFZ2R1RaXzZwZjBEekhhRzhlSGVqUWl6azVKdE1nWHp5MXVxWmJR?oc=5",
-      "fuente": "Interempresas Media",
-      "fecha": "2026-11-19T08:00:00.000Z",
-      "tema": "cultivo de coco Colombia",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Jennifer Lopez recibe críticas por sus bálsamos labiales de edición limitada 'ridículamente caros'",
-      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOekpscFJvTWRINHpaTWsyczlRZ3VnTVktMV96TWlFaGh4aDlNMVh2QURTQU1OSHhGTF9wVmxuaGozVnZ0dVhpbnROT0gteUdtUkh2WFdFNUsyay0zbXZsM1ZNRUp5OE4waG55eGZDTVUxeUZvWEM3TkxjVFJNUHM5NUdjU2tnRnhmbWVNcnZHUlRkSmV6VGc?oc=5",
-      "fuente": "The Mirror US en Español",
-      "fecha": "2026-11-19T08:00:00.000Z",
+      "titulo": "Coco Bongo Cancún 2026: Precios de las entradas y cuáles merecen la pena.",
+      "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vT2VGbmZEaldPNFd3MTJKanI2SkI4ME85clJielduVEFlVWhwWUJBcWJkVTdlSmdHLTVqczdSR0JYdFpoZkoxTXFBUDhPUjdjcXVibEJVN0Q5Qk9CTG9iVQ?oc=5",
+      "fuente": "www.guiamexico.com.br",
+      "fecha": "2026-11-20T08:00:00.000Z",
       "tema": "precio del coco",
       "idioma": "es"
     },
     {
-      "titulo": "Gobierno negocia con el BID cerca de US$500 millones para un proyecto de palma de aceite que incluye sustituir cultivos ilícitos",
-      "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQmUyd3RsZGwyUlZNZkR0dk5KTXpFYkstVVJRRUlBZTE1b2J0ektqSEtvV0pOeERWWmlzYmdYUzRlQ1o2cURwVHEyekhaTDE1UWVBMnU1Z1BrNE1fVkdOVGI2YWRYVnJXSXlJZmpESHhaTTJkSzh5WGZsYjZxWEN0S1A2QWhiUFVFWjBWODcwaEtkS0hQT2tCVnVkRjhxN3dMdUU2X1dJLWpTV0xfRlBXN25nbjF3VFRicFFDdzV5RTR0NXBvaXJNdzk5VjdKSXNHYjZxUGFJTFZUVmpqSlM4NXVyWDFRLVZ1WHhEY3loM0hURlpNY19aVHNMSUhFNFHSAYQCQVVfeXFMTXNmanQ4YWZ0RkN6NnJ5SFE5UHdoWE5JM0RURzVLSndEMU5TbV8xeldJOEU0bFdkMkM4T1dHYmxWek5tbHczRERmaE1sRWRMNUNWcTd1QmxJZXk4VmxITHBCRFFwa2pvb0NEYk9iV3lHclV4UTU4N0xxUE5sMTExTmc0aks0eTJCWXdUTUMwZ3hNT0Rsbkw2aXBDMmRsSFF3eUlzWVBJc3F5QlZZdTVTUGdna3ZZRTE4dXBNVloxaUxjQjZ3YUJBSlFpNnpjNzd1QjRFSDhOa0ZTQ191TExHZXItN184OXNzOTRvT3h3ZndQSUJtWDd4bzhFZmQtanNXdzZMZWQ?oc=5",
-      "fuente": "El Tiempo",
-      "fecha": "2026-11-18T08:00:00.000Z",
+      "titulo": "Evaluación agroeconómica comparativa de sustratos en cultivo hidropónico de tomate bajo invernadero: eficiencia hídrica y rentabilidad de la perlita en comparación con la fibra de coco en dos ciclos de cultivo",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd3pxWDlkamIzNHJnV2ppVm05SHhzSlJRNFpES0NjWXpMdnlDVGgyaVo2aVNaZ0NrTWNSb1BTeE1fMU1FRWlReEM2TkZmcEVFcmNZang3MGtBUE14dGotNlpxRzRqeXRGenJ3VEZpamtWMUtiM2hvdWl2UXJaX0J4WXU2dXFHLWR1MVVoY1BmblNOeVhoS0xTRDZqY0VnRENwSDhFWFZ2R1RaXzZwZjBEekhhRzhlSGVqUWl6azVKdE1nWHp5MXVxWmJR?oc=5",
+      "fuente": "Interempresas Media",
+      "fecha": "2026-11-19T08:00:00.000Z",
       "tema": "cultivo de coco Colombia",
       "idioma": "es"
     },
@@ -208,14 +136,6 @@
       "fecha": "2026-11-17T08:00:00.000Z",
       "tema": "agua de coco Colombia",
       "idioma": "es"
-    },
-    {
-      "titulo": "Outlook 2027: Flavor Trends",
-      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHNUp4MGdULVVLMnUwcmZ5aUtfZjVUOGRDalFrWUR1VG5icE1wRmNzbGJmbjVpOU5ZVWJkMXlpbVZtNlBxUWpZb0pSTDhaSDh6cWsxZ0UwcmdDLUZSR0NsbUsyZjVEd0QtNExaUjlTREZKd0wtR0NuMTFjRQ?oc=5",
-      "fuente": "IFT.org",
-      "fecha": "2026-11-17T08:00:00.000Z",
-      "tema": "coconut water demand",
-      "idioma": "en"
     },
     {
       "titulo": "Coconut & Copra Market: Firm India, Steady Desiccated Prices",
@@ -238,6 +158,38 @@
       "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0YVUwMmlaVTlNOXVOaTI1QUZXYnFQMkVua0UxZzBkbnNNcUJNeTNpQWRhc1hPeDZFd2F0NVNSakctcWtXa3R0eHBKSVB0TFBXTnJkX0FNUm11aF9fSnE1c2lLRVkwQQ?oc=5",
       "fuente": "Tridge",
       "fecha": "2026-11-14T08:00:00.000Z",
+      "tema": "coconut water demand",
+      "idioma": "en"
+    },
+    {
+      "titulo": "Coconut oil holds steady as copra squeeze fails to lift market",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2U1b09taUVNS0tMRklOUHlGWE9mTzFfMXdrM2lmMGlpdmE1bFotVkJIYTVadlVWeE1HREgzNS1CNmZ2T2k0TklodXFnVklYVE13c3p2MmVKUDlWRGpSWjJsLUR3cjR6RFFLMEpfb3JUR25GTTRQUmpGTTdnWTJmYzQtSzQwRW90SXp5aGsxVnc2UC00M0stRG05OVR3aUV3ZVYxcHVYc25weFNVRVlvZVF5X1k5Y2lPQUI4bW5MUjUzSjNiMzgzUEZyQ1haQTA?oc=5",
+      "fuente": "food.economictimes.indiatimes.com",
+      "fecha": "2026-11-13T08:00:00.000Z",
+      "tema": "coconut market prices",
+      "idioma": "en"
+    },
+    {
+      "titulo": "Desiccated coconuts: stable export prices despite rising costs",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVEVzak9kMFE3LTJzYzZkcGdrSXJPZjUtM0tveFdfeS1HUk5lTnk4VzlhLUV1SWpoTkpOSlQxRFoxZUJCakFrWDdMeDFfdGk0UmNYcEE2OUpCVmVkRDdKWDh4cjdWTjZncXJXcklVMmhRQ2xkYWRPbm4xdWYwNXlTRm5JdUVUanFoMW14LTIxQWlNZ2ZqNXBaTndYLWU1QQ?oc=5",
+      "fuente": "Mundus Agri",
+      "fecha": "2026-11-10T08:00:00.000Z",
+      "tema": "coconut market prices",
+      "idioma": "en"
+    },
+    {
+      "titulo": "El agua de coco llegó a utilizarse como suero intravenoso: La historia detrás de esta bebida",
+      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEdOYlpNcHlXYW4tRmUxQWFIUjdaR1AzZDIyR2llUVp3c0pzZzJNYXBxNkxrQ3lQMXg3LXJFemVNUGV6MVd2b0hObUplTElZRldMZFlzYW1TSm5ENmFkcy15dXVQS082ZVFBVjhmRkQxMGVhWVlvaTVZVUlJeFNrN3ByUUVrTWtGcU9hZjdQMA?oc=5",
+      "fuente": "Yahoo",
+      "fecha": "2026-11-09T08:00:00.000Z",
+      "tema": "agua de coco Colombia",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Automated irrigation cuts water use by 50% in coconut farm comparison",
+      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdE9Sd1R0VTdXS1ZocWxOZFF4eGtESDZnWlNrM0I0S25tSDVWZEJ3VHllTTkyelZocmJ3cG5Hci1SY1k0TjUwdnpPTXhkWlFyMXhIbC1nQktLWDVhTE5jZkJOTjhuYmYzM2FnMEVLX05yVVUtTUNONlpwOU0yMWRfNDExU0huYmRSWUNTcmVoWGJIbHhuSzNYN3BZcC15X3Y0bUZwOWU4cEFjZmRIU01DcmpEalZvci0zQ2RzZk5BV0lLSzR5?oc=5",
+      "fuente": "FreshPlaza",
+      "fecha": "2026-11-09T08:00:00.000Z",
       "tema": "coconut water demand",
       "idioma": "en"
     }

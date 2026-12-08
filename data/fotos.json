@@ -1,19 +1,7 @@
 {
-  "fecha": "2026-12-08T10:50:23.689Z",
+  "v": 2,
+  "fecha": "2026-12-08T10:53:44.508Z",
   "fotos": [
-    {
-      "titulo": "File:Coprah HivaOa 20061112.jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Coprah_HivaOa_20061112.jpg/1920px-Coprah_HivaOa_20061112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Coprah_HivaOa_20061112.jpg",
-      "ancho": 3888,
-      "alto": 2592,
-      "mime": "image/jpeg",
-      "autor": "Sémhur ·✉·✍·",
-      "licencia": "CC BY-SA 3.0",
-      "descripcion": "Copra drying in the village of Hanaiapa, island of Hiva Oa, Marquesas Islands, French Polynesia",
-      "archivo": "img/fotos/coco-1.jpg",
-      "tema": "coconut plantation"
-    },
     {
       "titulo": "File:Coconut farm.jpg",
       "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Coconut_farm.jpg/1920px-Coconut_farm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -24,20 +12,59 @@
       "autor": "Challiyan at Malayalam Wikipedia",
       "licencia": "CC BY 3.0",
       "descripcion": "Coconut_farm",
+      "archivo": "img/fotos/coco-1.jpg",
+      "tema": "coconut farm"
+    },
+    {
+      "titulo": "File:Coconut Tree Farm.JPG",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Coconut_Tree_Farm.JPG/1920px-Coconut_Tree_Farm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Coconut_Tree_Farm.JPG",
+      "ancho": 2592,
+      "alto": 1944,
+      "mime": "image/jpeg",
+      "autor": "Ranjithsiji",
+      "licencia": "CC BY-SA 3.0",
+      "descripcion": "Coconut Tree Farm Kerala",
       "archivo": "img/fotos/coco-2.jpg",
+      "tema": "coconut farm"
+    },
+    {
+      "titulo": "File:India - TN - 11-01 - The Farm - 14 - Coconut grove (5444831031).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/India_-_TN_-_11-01_-_The_Farm_-_14_-_Coconut_grove_%285444831031%29.jpg/1920px-India_-_TN_-_11-01_-_The_Farm_-_14_-_Coconut_grove_%285444831031%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pagina": "https://commons.wikimedia.org/wiki/File:India_-_TN_-_11-01_-_The_Farm_-_14_-_Coconut_grove_(5444831031).jpg",
+      "ancho": 2048,
+      "alto": 1365,
+      "mime": "image/jpeg",
+      "autor": "McKay Savage from London, UK",
+      "licencia": "CC BY 2.0",
+      "descripcion": "Coconut grove, in planted symmetry.",
+      "archivo": "img/fotos/coco-3.jpg",
+      "tema": "coconut farm"
+    },
+    {
+      "titulo": "File:Koh Mak (island), Thailand, Coconut palm plantation.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Koh_Mak_%28island%29%2C_Thailand%2C_Coconut_palm_plantation.jpg/1920px-Koh_Mak_%28island%29%2C_Thailand%2C_Coconut_palm_plantation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Koh_Mak_(island),_Thailand,_Coconut_palm_plantation.jpg",
+      "ancho": 4032,
+      "alto": 2688,
+      "mime": "image/jpeg",
+      "autor": "Vyacheslav Argenberg",
+      "licencia": "CC BY 4.0",
+      "descripcion": "Coconut palm plantation. In Thailand, when you start to look around you will notice coconut palm trees just about everywhere. Coconuts grow at the top of tall p",
+      "archivo": "img/fotos/coco-4.jpg",
       "tema": "coconut plantation"
     },
     {
-      "titulo": "File:Copra collection, Kami Memperkenalkan Maluku dan Irian Barat, p16.jpg",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/Copra_collection%2C_Kami_Memperkenalkan_Maluku_dan_Irian_Barat%2C_p16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Copra_collection,_Kami_Memperkenalkan_Maluku_dan_Irian_Barat,_p16.jpg",
-      "ancho": 1254,
-      "alto": 1059,
+      "titulo": "File:Cuba - Coconut grove.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Cuba_-_Coconut_grove.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Cuba_-_Coconut_grove.jpg",
+      "ancho": 1527,
+      "alto": 962,
       "mime": "image/jpeg",
-      "autor": "Uncredited.",
+      "autor": "Unknown author",
       "licencia": "Public domain",
-      "descripcion": "Copra collection, Kami Memperkenalkan Maluku dan Irian Barat, p16",
-      "archivo": "img/fotos/coco-3.jpg",
+      "descripcion": "Photomechanical print (postcard) \nUndivided back",
+      "archivo": "img/fotos/coco-5.jpg",
       "tema": "coconut plantation"
     },
     {
@@ -50,7 +77,7 @@
       "autor": "Hans Hillewaert",
       "licencia": "CC BY-SA 3.0",
       "descripcion": "Coconut Palm at Cahuita, Costa Rica",
-      "archivo": "img/fotos/coco-4.jpg",
+      "archivo": "img/fotos/coco-6.jpg",
       "tema": "coconut palms with fruits"
     },
     {
@@ -63,7 +90,7 @@
       "autor": "Oleg Yunakov",
       "licencia": "CC BY-SA 4.0",
       "descripcion": "Cocos nucifera",
-      "archivo": "img/fotos/coco-5.jpg",
+      "archivo": "img/fotos/coco-7.jpg",
       "tema": "coconut palms with fruits"
     },
     {
@@ -76,34 +103,8 @@
       "autor": "IGANZE",
       "licencia": "CC BY 4.0",
       "descripcion": "Coconut Palm plant and fruits from Hawaii in  USA",
-      "archivo": "img/fotos/coco-6.jpg",
-      "tema": "coconut palms with fruits"
-    },
-    {
-      "titulo": "File:Kuthodaw main shrine.JPG",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Kuthodaw_main_shrine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Kuthodaw_main_shrine.JPG",
-      "ancho": 1600,
-      "alto": 1200,
-      "mime": "image/jpeg",
-      "autor": "Wagaung at English Wikipedia",
-      "licencia": "CC BY-SA 3.0",
-      "descripcion": "The main shrine at the end of the southern saungdan (covered approach), Kuthodaw Pagoda, Mandalay, Myanmar.\nThe Buddha is surrounded by smaller images including",
-      "archivo": "img/fotos/coco-7.jpg",
-      "tema": "green coconuts bunch"
-    },
-    {
-      "titulo": "File:Baigan Ka Salan.JPG",
-      "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Baigan_Ka_Salan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Baigan_Ka_Salan.JPG",
-      "ancho": 1050,
-      "alto": 695,
-      "mime": "image/jpeg",
-      "autor": "Preeti gupte rajesh",
-      "licencia": "CC BY-SA 4.0",
-      "descripcion": "baigan Ka Salan\nIngredients\nTurmeric Pinch\nOnion sliced 1\nChilly powder 1Tablespoons\nCoriander  powder 1Teaspoons\nCumin powder 1/2 Teaspoons\nCurry leaves 2 Spri",
       "archivo": "img/fotos/coco-8.jpg",
-      "tema": "green coconuts bunch"
+      "tema": "coconut palms with fruits"
     },
     {
       "titulo": "File:Fresh Banana and Coconut Fruit Stall.jpg",
