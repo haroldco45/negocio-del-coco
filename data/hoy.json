@@ -1,6 +1,14 @@
 {
-  "actualizado": "2026-12-11T15:19:12-05:00",
+  "actualizado": "2026-12-12T05:40:36-05:00",
   "noticias": [
+    {
+      "titulo": "Viceprimer Ministro Ho Quoc Dung: Mejorar el valor y generar un nuevo impulso para el desarrollo de la industria del coco en Vietnam.",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc3BHcUI1V3NKc1RpZFlYR0ZRdFkwOV9fdE54M1RQT0dpMFhiWWFxYXI0MFppaEQ0NTF2aW43eHJuOU45NnVfRTgybW9BbnVvOE8tRUFDOFZDUV9uV2Y3RjE2VVA2alYwekNITDl2Vlc1RGFMUDl2WVBsV2pXdXVTLUxwYzd0OFYzbGtmMHVscnF0NW5WRlRaUzctSzFQWFdkOGQ1ODFQei1tX2ItcmNkanJnRERvb28?oc=5",
+      "fuente": "Vietnam.vn",
+      "fecha": "2026-12-12T06:53:05.000Z",
+      "tema": "Fedecoco OR \"productores de coco\"",
+      "idioma": "es"
+    },
     {
       "titulo": "Precios del coco estables en India, 11 Dec 2026",
       "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMWpWcjh5d01oM09yUFB0X3RodkRpSXIwY3pheHh4RXVsUUdyUGdndFV0MHF2RWVlNHczQndQTzI4NlFjdWF6dnhjaWlTQ2ZZRXRqZDVNaG9kYi16STlscTVGbElUeEpzamgydDFhbF85Vm1rdldfeVpVRjlNa0R3SlY2ZXpsMzFRUWhHYXd1SVZXZU8yYzUyOV9HV2FERkhZbEdvU2J5eEVTLUFMNG52VGRTZDhaZ1NJRjhJb0pn?oc=5",
@@ -42,14 +50,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "Coconut Prices Rise in India, 9 Dec 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOXzZIRTUyZk1DUlVPUTMwYWI5aUJPNWVqc0ZkOXpObnhpMzdVSHhBWkRGMWthRWZuXzNlR2o3YmljaUhRazMwY2xtYUt2YmI1UU8xZ3dTLWIwdmRPSU1lSHNVMUhpeHpuRjdMWk9RWllPR1liLWk5NUdLN20wUU9GQm4ydk93aG9Ob0FrSVlSRE0?oc=5",
-      "fuente": "CMB News",
-      "fecha": "2026-12-09T17:12:19.000Z",
-      "tema": "coconut market prices",
-      "idioma": "en"
-    },
-    {
       "titulo": "From Discarded Coconut Water to Mogu Mogu: Turning Agricultural Waste Into Global Value",
       "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzJqbWkzX2tUaFRZaFJYQ2FBMjBiVGk4US1GUHVnT3RYMy1ZRnR3YlhHY015N2cyWklLYURUV0lIdG9uNlktRDFNYm1zZURkWENxeDRKMTlnUnUzcmE5bzd0dllvaTJTT21Qc2RoX3Y3OTN6OFlEUWJiaDZlckxCOEdCMWQ2WC0yQXdTdHJZQlNuM2RQVkE?oc=5",
       "fuente": "Yahoo Finance",
@@ -74,14 +74,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "The monkeys paying the price for Thailand's coconuts",
-      "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMN3c1X0xfeHVyZ3Vtb1pBQVZaTE9VWG5JNlhhMWwwZ3NNYkphQk12SmJqc3pmZkFsclFrRl85Nkk5N1Vyci14VnRqSFdESnlkTjExeUlMRGZpZ09jbFc3MG9EZnVTR0NJRzNOZGM0RmdWTEdhUGZr?oc=5",
-      "fuente": "Channel 4 News | Substack",
-      "fecha": "2026-12-05T09:01:32.000Z",
-      "tema": "coconut market prices",
-      "idioma": "en"
-    },
-    {
       "titulo": "Fresh Coconut Suppliers & Prices in United States — Market Overview 2026",
       "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mai1keFpKeS1jNUJ3QjFuYnN3TE5GOTZmUFE4cUNJU3hOUEd1Y1FLQVZXamV6djJudU82WC1rOVpWZEZjaXhDTDJ6aW13bjN3UWF0b2JncjlwMWtRaGVmQW9TWnh5Zw?oc=5",
       "fuente": "Tridge",
@@ -102,6 +94,30 @@
       "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfX21MODJtSTREbnIxbjRRQl9teTROQjRqZTRrbjh1a0NrME8wc0ItX3dJUmdWZWZIbGtfVFdCTE1GdGhxQjY5dEtpWW55WHI3NjlsQ3FoN2NzeDg5eXhETkxR?oc=5",
       "fuente": "Tridge",
       "fecha": "2026-12-05T08:00:00.000Z",
+      "tema": "coconut market prices",
+      "idioma": "en"
+    },
+    {
+      "titulo": "Fresh Coconut Prices & Trade in Bermuda — Market Overview 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yMHJTXzNqbXlaMFdzZHByWVhFWnc3QlBiSVpJRDF1WXViZWs2U0JJT2tWX2RqXzgzSnJNc2ZwdWhiNjVYUXFFMkVKbF9DU2NjUUc5Q3JXTkNJdTlQMkxsU3pzTkV4QQ?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "tema": "coconut market prices",
+      "idioma": "en"
+    },
+    {
+      "titulo": "PETA demands a ban on Thai coconut milk over monkey labour",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFJyNnYtbGdVdDNmT1ZuUmdjQUNZdE5MZUJRWEM5UldxYjg0OXdzaEdKQmotY3ZhRVlWNDB2MVRoQnhFWTNLN1JnSkR1cGxlM3pUVWNIRzVRSjhfR25SWjdydllpTk1wT2RLaTJTeFk5TnNxdkxGSGZyMUVPcURTX1Y2S0c3TDNXMEVHNkswNkNULWNEcTJ4SGpVQnlSUzIzb2FJZE5OT29KMjdScHl1YkgycElMUjE1?oc=5",
+      "fuente": "Around Prague",
+      "fecha": "2026-12-04T21:12:29.000Z",
+      "tema": "coconut water demand",
+      "idioma": "en"
+    },
+    {
+      "titulo": "Coconut Cream Liberia Prices & Trade Data | Market Overview 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44VVFnN045VWt3NzVvQWFIMnYySjEzdGRwVWpSVF9DT0stMG8tSWU4Qnl0RVMwaTZha2FnRC1NY2YxdnA4V18yanM4OVhMWFFiVjBrTjBmWUQ5MWk2TFE2eWVrWDFEUQ?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-11-29T08:00:00.000Z",
       "tema": "coconut market prices",
       "idioma": "en"
     },
@@ -138,10 +154,10 @@
       "idioma": "es"
     },
     {
-      "titulo": "Rhode lip gloss and coconut water: The ridiculous ways Gen Z is prepping for the apocalypse",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbzFseUZXMGswXzNXSjNqb2RXNzR3MnlSSFVjRDBxa3lkTS1kdzVseU9CMkZVUWl2VWlyd2xGS041S2ZWQm92Zk16bFVGZTlaalM3QXk0WE9VaEFOV283WnFMcURCdTFYSkE5a3J2eFZ4MTN0UUVRWm0ydmFROXVWelRIckplMHhSMXlTZ2FHSWlvRHFJbEd0YTBXNTQtdkE?oc=5",
-      "fuente": "New York Post",
-      "fecha": "2026-11-24T08:00:00.000Z",
+      "titulo": "Coconut Water Market Size, Share | Industry Report [2026-2034]",
+      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoakZHdjJsR1B5dEJrWFlDeVVEdHJDcFJMbFV5empPbUxpeDlBZ0dxbXpQLXl0TGI2VlRQWGpBV0haRHQ2THpXRDQ5Ql9hemsya1lwNUU0THBKaW11SllPTWR5MWFjMEFLcUowRDhtMGFtRjlwcEE?oc=5",
+      "fuente": "Fortune Business Insights",
+      "fecha": "2026-11-23T08:00:00.000Z",
       "tema": "coconut water demand",
       "idioma": "en"
     },
@@ -170,14 +186,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "Yo quiero un Coco, que esté llenito y que no esté roto",
-      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZi00cWxFdFVKX2E1dndJa01TUmpoRDJOamQ4cGdlMUdlVXF3anNhYnhtaXBLQmVlRVNkSHIzRU54SmJsRy1PSDNQUGV3aGwyMURBeXk4QUwxd3dlSnJBZXRIbXZjb003ZkU2WEJnYTFQc0hfb0FiTU1TNzBiZTBtaktzSXpjVFZNWkh0RTNwbw?oc=5",
-      "fuente": "Proclama del Pacifico",
-      "fecha": "2026-11-19T08:00:00.000Z",
-      "tema": "agua de coco Colombia",
-      "idioma": "es"
-    },
-    {
       "titulo": "How Investors Are Reacting To Vita Coco Company (COCO) Packaged Coconut Water Growth Forecast",
       "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT3hEOUc1LXdtZ0NsUkVzNzFYX2Fod2dJQ3Btd19ZbGwyRWk1ZGlHRnFxbEc4TjlObm9PMDkwVUVwaVpPWTdRTS1QLUw4Z1VJajNVa0FkNWNWejlTUHhxZ1BPYzFCQjBSdlFYYmxNYThUM0ZpN2NJU09iX2pSNUo0bzl3YzVXTWpDcnVsTll6LUJpSDdsQXA5MHJxX1F4dnBFOEtLX2w3QVZnTGYtOUo4N1lVOWpXLU53ckc4anVuUzlGLTZXQVR0Qmp3Mm1LMmN2cm90Ym5yOW3SAd4BQVVfeXFMUHk2aERGQXAwSS1fUTNCbndKSkpOeGprdHJEX0owQkotcHhLc0RScHlaX25UTUNxZjZmVnZxbUlibEZ1Yy1kRVZHWmh6TXJvVFFNdFFGeXp4RzBJdENWUFpnOWxybkNMZUxvY01Qb3BMa1pVaXc2YXAtNGVSa2dKVXRWb1lfQVFmOVRPYldTSG05UGRydnJkbGtUemFlYzVwbkdiSlFhSHJMNDRiSlp0b2tCUGQ5OGFha3Iyb3ZheWhMblN1WXJOaExod0Z4b2lHdmFkOERTS1BmYVdvMXZB?oc=5",
       "fuente": "Simply Wall St",
@@ -199,14 +207,6 @@
       "fuente": "CMB News",
       "fecha": "2026-11-16T08:00:00.000Z",
       "tema": "coconut market prices",
-      "idioma": "en"
-    },
-    {
-      "titulo": "Coconut Water Market Size, Share | Industry Report [2026-2034]",
-      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoakZHdjJsR1B5dEJrWFlDeVVEdHJDcFJMbFV5empPbUxpeDlBZ0dxbXpQLXl0TGI2VlRQWGpBV0haRHQ2THpXRDQ5Ql9hemsya1lwNUU0THBKaW11SllPTWR5MWFjMEFLcUowRDhtMGFtRjlwcEE?oc=5",
-      "fuente": "Fortune Business Insights",
-      "fecha": "2026-11-16T08:00:00.000Z",
-      "tema": "coconut water demand",
       "idioma": "en"
     },
     {
