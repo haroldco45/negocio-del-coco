@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "fecha": "2026-12-08T10:53:44.508Z",
+  "fecha": "2026-12-15T23:34:16.626Z",
   "fotos": [
     {
       "titulo": "File:Coconut farm.jpg",
@@ -13,33 +13,7 @@
       "licencia": "CC BY 3.0",
       "descripcion": "Coconut_farm",
       "archivo": "img/fotos/coco-1.jpg",
-      "tema": "coconut farm"
-    },
-    {
-      "titulo": "File:Coconut Tree Farm.JPG",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Coconut_Tree_Farm.JPG/1920px-Coconut_Tree_Farm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Coconut_Tree_Farm.JPG",
-      "ancho": 2592,
-      "alto": 1944,
-      "mime": "image/jpeg",
-      "autor": "Ranjithsiji",
-      "licencia": "CC BY-SA 3.0",
-      "descripcion": "Coconut Tree Farm Kerala",
-      "archivo": "img/fotos/coco-2.jpg",
-      "tema": "coconut farm"
-    },
-    {
-      "titulo": "File:India - TN - 11-01 - The Farm - 14 - Coconut grove (5444831031).jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/India_-_TN_-_11-01_-_The_Farm_-_14_-_Coconut_grove_%285444831031%29.jpg/1920px-India_-_TN_-_11-01_-_The_Farm_-_14_-_Coconut_grove_%285444831031%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:India_-_TN_-_11-01_-_The_Farm_-_14_-_Coconut_grove_(5444831031).jpg",
-      "ancho": 2048,
-      "alto": 1365,
-      "mime": "image/jpeg",
-      "autor": "McKay Savage from London, UK",
-      "licencia": "CC BY 2.0",
-      "descripcion": "Coconut grove, in planted symmetry.",
-      "archivo": "img/fotos/coco-3.jpg",
-      "tema": "coconut farm"
+      "tema": "coconut plantation"
     },
     {
       "titulo": "File:Koh Mak (island), Thailand, Coconut palm plantation.jpg",
@@ -51,7 +25,7 @@
       "autor": "Vyacheslav Argenberg",
       "licencia": "CC BY 4.0",
       "descripcion": "Coconut palm plantation. In Thailand, when you start to look around you will notice coconut palm trees just about everywhere. Coconuts grow at the top of tall p",
-      "archivo": "img/fotos/coco-4.jpg",
+      "archivo": "img/fotos/coco-2.jpg",
       "tema": "coconut plantation"
     },
     {
@@ -64,125 +38,21 @@
       "autor": "Unknown author",
       "licencia": "Public domain",
       "descripcion": "Photomechanical print (postcard) \nUndivided back",
-      "archivo": "img/fotos/coco-5.jpg",
+      "archivo": "img/fotos/coco-3.jpg",
       "tema": "coconut plantation"
     },
     {
-      "titulo": "File:Cocos nucifera (fruits).jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Cocos_nucifera_%28fruits%29.jpg/1920px-Cocos_nucifera_%28fruits%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Cocos_nucifera_(fruits).jpg",
-      "ancho": 3800,
-      "alto": 2848,
-      "mime": "image/jpeg",
-      "autor": "Hans Hillewaert",
-      "licencia": "CC BY-SA 3.0",
-      "descripcion": "Coconut Palm at Cahuita, Costa Rica",
-      "archivo": "img/fotos/coco-6.jpg",
-      "tema": "coconut palms with fruits"
-    },
-    {
-      "titulo": "File:Coconut palm fruits.jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Coconut_palm_fruits.jpg/1920px-Coconut_palm_fruits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Coconut_palm_fruits.jpg",
-      "ancho": 5712,
-      "alto": 4284,
-      "mime": "image/jpeg",
-      "autor": "Oleg Yunakov",
-      "licencia": "CC BY-SA 4.0",
-      "descripcion": "Cocos nucifera",
-      "archivo": "img/fotos/coco-7.jpg",
-      "tema": "coconut palms with fruits"
-    },
-    {
-      "titulo": "File:Coconut Palm plant and fruits from Hawaii.jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Coconut_Palm_plant_and_fruits_from_Hawaii.jpg/1920px-Coconut_Palm_plant_and_fruits_from_Hawaii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Coconut_Palm_plant_and_fruits_from_Hawaii.jpg",
-      "ancho": 4624,
-      "alto": 3468,
-      "mime": "image/jpeg",
-      "autor": "IGANZE",
-      "licencia": "CC BY 4.0",
-      "descripcion": "Coconut Palm plant and fruits from Hawaii in  USA",
-      "archivo": "img/fotos/coco-8.jpg",
-      "tema": "coconut palms with fruits"
-    },
-    {
-      "titulo": "File:Fresh Banana and Coconut Fruit Stall.jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Fresh_Banana_and_Coconut_Fruit_Stall.jpg/1920px-Fresh_Banana_and_Coconut_Fruit_Stall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Fresh_Banana_and_Coconut_Fruit_Stall.jpg",
+      "titulo": "File:Barranquillas palos de coco.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Barranquillas_palos_de_coco.jpg/1920px-Barranquillas_palos_de_coco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Barranquillas_palos_de_coco.jpg",
       "ancho": 2048,
-      "alto": 1153,
+      "alto": 1536,
       "mime": "image/jpeg",
-      "autor": "PAULIX04",
-      "licencia": "CC BY-SA 4.0",
-      "descripcion": "This indoor eye-level photograph captures a bustling market stall brimming with piles of fresh bananas and stacked coconuts. The tables and shelves are organize",
-      "archivo": "img/fotos/coco-9.jpg",
-      "tema": "green coconuts bunch"
-    },
-    {
-      "titulo": "File:Coconuts harvesting in Tanzania.jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Coconuts_harvesting_in_Tanzania.jpg/1920px-Coconuts_harvesting_in_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Coconuts_harvesting_in_Tanzania.jpg",
-      "ancho": 5184,
-      "alto": 3456,
-      "mime": "image/jpeg",
-      "autor": "Rasheedhrasheed",
-      "licencia": "CC BY-SA 4.0",
-      "descripcion": "This is an image of Cultural Fashion or Adornment from",
-      "archivo": "img/fotos/coco-10.jpg",
-      "tema": "coconut harvest"
-    },
-    {
-      "titulo": "File:Aguadilla - Coconut Harvest.jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Aguadilla_-_Coconut_Harvest.jpg/1920px-Aguadilla_-_Coconut_Harvest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Aguadilla_-_Coconut_Harvest.jpg",
-      "ancho": 3265,
-      "alto": 2018,
-      "mime": "image/jpeg",
-      "autor": "Published for Jose Ferrari, Inc., Aguadilla by Tichnor Brothers, Boston",
-      "licencia": "Public domain",
-      "descripcion": "Photomechanical print (postcard) : halftone, colored \nDivided back \n\nPrinted by Tichnor Bros. (68918)",
-      "archivo": "img/fotos/coco-11.jpg",
-      "tema": "coconut harvest"
-    },
-    {
-      "titulo": "File:Green Coconut Fruits.jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Green_Coconut_Fruits.jpg/1920px-Green_Coconut_Fruits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Green_Coconut_Fruits.jpg",
-      "ancho": 4032,
-      "alto": 3024,
-      "mime": "image/jpeg",
-      "autor": "Ibrahim Achiri",
-      "licencia": "CC BY-SA 4.0",
-      "descripcion": "Cluster of green peeled and unpeeled coconut fruits harvested and sold in southern Ghana. The fruits have a delightful cool water within its endosperm, that can",
-      "archivo": "img/fotos/coco-12.jpg",
-      "tema": "coconut harvest"
-    },
-    {
-      "titulo": "File:Coconut Vendor, Marabella, Trinidad and Tobago.JPG",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Coconut_Vendor%2C_Marabella%2C_Trinidad_and_Tobago.JPG/1920px-Coconut_Vendor%2C_Marabella%2C_Trinidad_and_Tobago.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Coconut_Vendor,_Marabella,_Trinidad_and_Tobago.JPG",
-      "ancho": 3817,
-      "alto": 3054,
-      "mime": "image/jpeg",
-      "autor": "Kalamazadkhan",
-      "licencia": "CC BY-SA 3.0",
-      "descripcion": "Coconuts are a favourite in the country. These coconuts are generally young coconuts and are highly prized for the water inside. The jelly is miniscule at this ",
-      "archivo": "img/fotos/coco-13.jpg",
-      "tema": "coconut water vendor"
-    },
-    {
-      "titulo": "File:Green Coconut Vendor in India in Summer.jpg",
-      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Green_Coconut_Vendor_in_India_in_Summer.jpg/1920px-Green_Coconut_Vendor_in_India_in_Summer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "pagina": "https://commons.wikimedia.org/wiki/File:Green_Coconut_Vendor_in_India_in_Summer.jpg",
-      "ancho": 2816,
-      "alto": 2112,
-      "mime": "image/jpeg",
-      "autor": "User:Ankurjain",
-      "licencia": "CC BY 2.5",
-      "descripcion": "A Green Coconut Vendor at Mayur Vihar in Delhi, India in Summer 2007 (25th May 2007). The coconut water and its soft flesh are a delicacy in a hot country like ",
-      "archivo": "img/fotos/coco-14.jpg",
-      "tema": "coconut water vendor"
+      "autor": "Jdvillalobos",
+      "licencia": "CC BY 3.0",
+      "descripcion": "Barranquilla coconut trees",
+      "archivo": "img/fotos/coco-4.jpg",
+      "tema": "Cocos nucifera Colombia"
     }
   ]
 }
