@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T14:23:03-05:00",
+  "actualizado": "2026-12-18T17:56:50-05:00",
   "noticias": [
     {
       "titulo": "BTIG inicia la cobertura de The Vita Coco Co con «compra» y fija un precio objetivo de $82",
@@ -40,14 +40,6 @@
       "fecha": "2026-12-16T02:26:41.000Z",
       "tema": "precio del coco",
       "idioma": "es"
-    },
-    {
-      "titulo": "Desiccated coconuts: between market pressure and supply risks",
-      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSmp0REU4anE4QXdGeVNLLTF0NlRRUjVSRm96M3pPRDk1a2F5TzdMM2c4RGJsalg0VndGNFFuOUlrQTFLamR0RGJnU2o1RV9yaWNQcklWZkQweUtfWkR6T1RmZzVSWW5oS0ExdzlKc3NsQW05ODFrR29zbm92Qkxzd3Z1ZElFcU1fUDBRc1BMWWFxWllyWEJZ?oc=5",
-      "fuente": "Mundus Agri",
-      "fecha": "2026-12-15T15:54:06.000Z",
-      "tema": "coconut market prices",
-      "idioma": "en"
     },
     {
       "titulo": "El objetivo es aumentar la facturación de las exportaciones de coco de la provincia a 1.000 millones de dólares estadounidenses.",
@@ -94,14 +86,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEbUgzbzN6MWZRVDJBWUNQY3F0NldBUFFIZndpZDg1M2NYMVBHNTFZTDlOU3B0eTVhRXBJYy1WVDBCTG1kb1MyMnNsVG9wVW43aV9OUkdNOWZYUnp5QWxjMXZ3d1hxTWtzR3dtZmt1NmFlOVlMTHVr?oc=5",
       "fuente": "Vietnam.vn",
       "fecha": "2026-12-12T11:09:12.000Z",
-      "tema": "Fedecoco OR \"productores de coco\"",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Viceprimer Ministro Ho Quoc Dung: Mejorar el valor y generar un nuevo impulso para el desarrollo de la industria del coco en Vietnam.",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc3BHcUI1V3NKc1RpZFlYR0ZRdFkwOV9fdE54M1RQT0dpMFhiWWFxYXI0MFppaEQ0NTF2aW43eHJuOU45NnVfRTgybW9BbnVvOE8tRUFDOFZDUV9uV2Y3RjE2VVA2alYwekNITDl2Vlc1RGFMUDl2WVBsV2pXdXVTLUxwYzd0OFYzbGtmMHVscnF0NW5WRlRaUzctSzFQWFdkOGQ1ODFQei1tX2ItcmNkanJnRERvb28?oc=5",
-      "fuente": "Vietnam.vn",
-      "fecha": "2026-12-12T06:53:05.000Z",
       "tema": "Fedecoco OR \"productores de coco\"",
       "idioma": "es"
     },
@@ -167,6 +151,14 @@
       "fuente": "Vietnam.vn",
       "fecha": "2026-12-04T08:00:00.000Z",
       "tema": "coconut water demand",
+      "idioma": "en"
+    },
+    {
+      "titulo": "Coconut Price Europe, 2 Dec 2026: EUR 3.23/kg FCA",
+      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkpfZ2h4QVM1aXhvTkFFNTYyQUM4NDJCeFRIU1VCeWdmdTFXREU2MFlkbGVOajVsT21ZZ0YwQnlNY1NZeHBFak9HbEpBaERyNjZIclR1c1QyeHlpcE04b0tYdFBWNVlQcGtzYmtiS0tNUkptTzFPcHhva2w2WU9rUWl2M19ranBZNWVNaXFhRkpBUVVTSDdJcU9waTF0dw?oc=5",
+      "fuente": "CMB News",
+      "fecha": "2026-12-02T08:00:00.000Z",
+      "tema": "coconut market prices",
       "idioma": "en"
     },
     {
@@ -239,6 +231,14 @@
       "fuente": "HSB Noticias",
       "fecha": "2026-11-20T08:00:00.000Z",
       "tema": "cultivo de coco Colombia",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Yo quiero un Coco, que esté llenito y que no esté roto",
+      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZi00cWxFdFVKX2E1dndJa01TUmpoRDJOamQ4cGdlMUdlVXF3anNhYnhtaXBLQmVlRVNkSHIzRU54SmJsRy1PSDNQUGV3aGwyMURBeXk4QUwxd3dlSnJBZXRIbXZjb003ZkU2WEJnYTFQc0hfb0FiTU1TNzBiZTBtaktzSXpjVFZNWkh0RTNwbw?oc=5",
+      "fuente": "Proclama del Pacífico",
+      "fecha": "2026-11-19T08:00:00.000Z",
+      "tema": "agua de coco Colombia",
       "idioma": "es"
     }
   ]
