@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T17:56:50-05:00",
+  "actualizado": "2026-12-18T20:50:54-05:00",
   "noticias": [
     {
       "titulo": "BTIG inicia la cobertura de The Vita Coco Co con «compra» y fija un precio objetivo de $82",
@@ -82,18 +82,18 @@
       "idioma": "en"
     },
     {
-      "titulo": "Definiendo un nuevo valor para la industria del coco en Vietnam.",
-      "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEbUgzbzN6MWZRVDJBWUNQY3F0NldBUFFIZndpZDg1M2NYMVBHNTFZTDlOU3B0eTVhRXBJYy1WVDBCTG1kb1MyMnNsVG9wVW43aV9OUkdNOWZYUnp5QWxjMXZ3d1hxTWtzR3dtZmt1NmFlOVlMTHVr?oc=5",
-      "fuente": "Vietnam.vn",
-      "fecha": "2026-12-12T11:09:12.000Z",
-      "tema": "Fedecoco OR \"productores de coco\"",
-      "idioma": "es"
-    },
-    {
       "titulo": "Fresh Coconut Suppliers & Prices in Saudi Arabia — Market Overview 2026",
       "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wY3gxeWEzTDlUNUUwdDNyYVd5LURBYTQ1QTR2RUdHWGN3TXF1cjR1Q01sTkY5ZnZLTlhtemt5bHVCVGJGZVM1N3V6eVJYQmdRM3gydzBJcFpHZkR3SDctMzVTM0RuUQ?oc=5",
       "fuente": "Tridge",
       "fecha": "2026-12-11T08:00:00.000Z",
+      "tema": "coconut market prices",
+      "idioma": "en"
+    },
+    {
+      "titulo": "Coconut Prices Steady in India, 11 Dec 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ0kxS29LaThlbHhuX2h3dDNoVjZIQ0d4LURPdmg1T0pvemVFVWJVSFVSc3RyZEdPdTQ3WmFZMTVia1VlSXcwX1RTVmpBTG9sV1BnV1dEWXFHQ0w0M01PSXFEQ0lZYThfRGRWSXRlMG5tQ0xfYzlacjZ4NEFUR2JrdGhzWWl4SmhRMXpEWHN0bjY?oc=5",
+      "fuente": "CMB News",
+      "fecha": "2026-12-11T07:34:57.000Z",
       "tema": "coconut market prices",
       "idioma": "en"
     },
@@ -114,14 +114,6 @@
       "idioma": "en"
     },
     {
-      "titulo": "La fibra de coco encuentra nuevos mercados en la agricultura, empaques y otros sectores",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3luZUpkQ0lWUzhBOFBUOHJ0d2xrNWhhbl92Y2wxd25SZ2lhZVFUN2x0eE1MWHRPU25UQ1dpdkI5UWNHNGJpMHgwekg2QUdheFRjblRfREl4XzRQVWlsRnNHQXpNNEZYb1VUM1EzTGc4aFNoZDlGYmNONVl5ZmREeE1ZU1NzM0l0aDNwYWxvNDBXd0xyVVBuS3EyM1oySTJFcFQxUVBYTWxzdEttYXA5RXBEM2syZmpPTWg5cF9uQ2lEWE11LVY4ai10MNIBywFBVV95cUxQWFBrQUNwN3JLb2V0cDRkZ1Ffa1FuX3dzV0NrRmxOQnpWMXdLZURwOGFINXZJQVRrNmJmT2pPeGlITlNZb2JzTDliSUlVbEFHUTQ4ZVFhWmFaWnFmX0dtdUtLTC1Rc05PQ09uZ3BKZFNWLVJGRHBKS2dSenk4WVlyVC0zc3hVdjJFTjJYeFoxTHctSGlGYnY2amFUV19xem5xeVpGcVZ3aWN2WG4xSTZOMk5XTVBRYnU3c2UtT1YtRXk1VVlZN3lRdG5UTQ?oc=5",
-      "fuente": "Agronegocios",
-      "fecha": "2026-12-09T21:14:14.000Z",
-      "tema": "agua de coco Colombia",
-      "idioma": "es"
-    },
-    {
       "titulo": "Precios del coco suben en India, 9 dic 2026",
       "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb2M4TG5XRzUtb000bjNuWThGeVFYNDYzODh3NV8yeVVxREpfVm02WlpoUWxkTmg2bHk4OGdPVVZENE5CRXdYak93dnJpWG15Q1NCS21leF8xeXB5YjBEN0MyOG1fSTZ6M2pneDJUdTgxOHowZVBOOHdxclFjWGFVZkR3cmFqUjhadHdyZWpNQWtFUmVGd04tQnlDVXAtTmE4X1ptbmlqMXVGSHNFVEVLUV96Q19vRXZq?oc=5",
       "fuente": "CMB News",
@@ -130,18 +122,26 @@
       "idioma": "es"
     },
     {
+      "titulo": "La fibra de coco encuentra nuevos mercados en la agricultura, empaques y otros sectores",
+      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3luZUpkQ0lWUzhBOFBUOHJ0d2xrNWhhbl92Y2wxd25SZ2lhZVFUN2x0eE1MWHRPU25UQ1dpdkI5UWNHNGJpMHgwekg2QUdheFRjblRfREl4XzRQVWlsRnNHQXpNNEZYb1VUM1EzTGc4aFNoZDlGYmNONVl5ZmREeE1ZU1NzM0l0aDNwYWxvNDBXd0xyVVBuS3EyM1oySTJFcFQxUVBYTWxzdEttYXA5RXBEM2syZmpPTWg5cF9uQ2lEWE11LVY4ai10MNIBywFBVV95cUxQWFBrQUNwN3JLb2V0cDRkZ1Ffa1FuX3dzV0NrRmxOQnpWMXdLZURwOGFINXZJQVRrNmJmT2pPeGlITlNZb2JzTDliSUlVbEFHUTQ4ZVFhWmFaWnFmX0dtdUtLTC1Rc05PQ09uZ3BKZFNWLVJGRHBKS2dSenk4WVlyVC0zc3hVdjJFTjJYeFoxTHctSGlGYnY2amFUV19xem5xeVpGcVZ3aWN2WG4xSTZOMk5XTVBRYnU3c2UtT1YtRXk1VVlZN3lRdG5UTQ?oc=5",
+      "fuente": "agronegocios",
+      "fecha": "2026-12-09T08:00:00.000Z",
+      "tema": "agua de coco Colombia",
+      "idioma": "es"
+    },
+    {
       "titulo": "Coconut Prices Rise in India, 9 Dec 2026",
       "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOXzZIRTUyZk1DUlVPUTMwYWI5aUJPNWVqc0ZkOXpObnhpMzdVSHhBWkRGMWthRWZuXzNlR2o3YmljaUhRazMwY2xtYUt2YmI1UU8xZ3dTLWIwdmRPSU1lSHNVMUhpeHpuRjdMWk9RWllPR1liLWk5NUdLN20wUU9GQm4ydk93aG9Ob0FrSVlSRE0?oc=5",
       "fuente": "CMB News",
-      "fecha": "2026-12-09T17:12:19.000Z",
+      "fecha": "2026-12-09T08:00:00.000Z",
       "tema": "coconut market prices",
       "idioma": "en"
     },
     {
       "titulo": "From Discarded Coconut Water to Mogu Mogu: Turning Agricultural Waste Into Global Value",
-      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzJqbWkzX2tUaFRZaFJYQ2FBMjBiVGk4US1GUHVnT3RYMy1ZRnR3YlhHY015N2cyWklLYURUV0lIdG9uNlktRDFNYm1zZURkWENxeDRKMTlnUnUzcmE5bzd0dllvaTJTT21Qc2RoX3Y3OTN6OFlEUWJiaDZlckxCOEdCMWQ2WC0yQXdTdHJZQlNuM2RQVkE?oc=5",
-      "fuente": "Yahoo Finance",
-      "fecha": "2026-12-08T08:00:00.000Z",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeUZZU0Z2eXVjV0dJeklXUURvbXhjWUVJcVhDdFNfVi1vZUlJLVJnN2xsMWc0WVBmc1NsR2ZRT2pfZGNyU3hiMDZlS0VXTWlEMHF5QUlDTFZEbjQ4T241c2NjZDFELTBsUUl3VlJSZDQyd0RmWllMWGM4ejNHYUxJWUVvcjNHQllUSTk0UVliRzZsaTkzdW43b3pFV0V3RkpLWF95S0h0dWQzWTR0OUh0ZXkzSG5iNmdwb0dlWi1fYWhkT256aDJJ?oc=5",
+      "fuente": "NewMediaWire",
+      "fecha": "2026-12-09T02:49:27.000Z",
       "tema": "coconut water demand",
       "idioma": "en"
     },
@@ -154,19 +154,19 @@
       "idioma": "en"
     },
     {
-      "titulo": "Coconut Price Europe, 2 Dec 2026: EUR 3.23/kg FCA",
-      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkpfZ2h4QVM1aXhvTkFFNTYyQUM4NDJCeFRIU1VCeWdmdTFXREU2MFlkbGVOajVsT21ZZ0YwQnlNY1NZeHBFak9HbEpBaERyNjZIclR1c1QyeHlpcE04b0tYdFBWNVlQcGtzYmtiS0tNUkptTzFPcHhva2w2WU9rUWl2M19ranBZNWVNaXFhRkpBUVVTSDdJcU9waTF0dw?oc=5",
-      "fuente": "CMB News",
-      "fecha": "2026-12-02T08:00:00.000Z",
-      "tema": "coconut market prices",
-      "idioma": "en"
-    },
-    {
       "titulo": "Coconut Price Europe, 1 Dec 2026: EUR 3.23/kg FCA",
       "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMTh0NWhSbnpGS1FLU2c5WHFXX2p1eVlsZ0hUUl9Bb1B2cXloZHBRbWp4WGdjM1QwdXFHVFBwSjByTHZQbk5OdGRxT2RfUWQwWHVDcDhqVU1Fd05za051eVJCLW53ak1CTWFrOGl4Zm9ObE1qaUtlUjQ5bnNYOU93aEs4aFkweVFqZFEwLUV5bWQ5Nzg?oc=5",
       "fuente": "CMB News",
       "fecha": "2026-12-01T08:00:00.000Z",
       "tema": "coconut market prices",
+      "idioma": "en"
+    },
+    {
+      "titulo": "Vita Coco Community Foundation and the Philippine Government Partner to Plant Coconut Seedlings: Securing the Future of Coconut Farming",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV0J2dG90bWJfNHFjcUZFcVJTb28wb0R3blNmUGlZOTJGVXhnWFFuNGtzMTJRbkpMSklCSGtpc09IVlpac0pXZGQ1Y2hFUV80VVRabGplU05WR0VrYVNGMDRpakl6WVhlM0RRRzNOT0pKMFN1SWRTQWYxemYwcjE4SmhXV0lGWG1EQ1E1X1M0aWhhZkNrNHpBRE90SHcyRVZrUFZjMGFWR3VlUQ?oc=5",
+      "fuente": "Yahoo Finance",
+      "fecha": "2026-12-01T08:00:00.000Z",
+      "tema": "coconut water demand",
       "idioma": "en"
     },
     {
@@ -208,14 +208,6 @@
       "fecha": "2026-11-26T08:00:00.000Z",
       "tema": "agua de coco Colombia",
       "idioma": "es"
-    },
-    {
-      "titulo": "Reviving Vietnam's tradition of harvesting coconut flower nectar",
-      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMEdGd0szcHVOOTQ0SzkwTzlJU29vVzE0Mmw1MHdsNDNic2Z5SmRTemo0enJ6NC0yRDYtV3FWT3g2MHY1eHBrZ29OTTNhZkgwcGZuZDE0NW1ELURXQjhrZDlYWUtnTjhJVGVZYmlubmdZbjJ6eVNjRTc3a2YtbDdmQV9wNWx3ZGdwbVp3MEdNV0czQW5G?oc=5",
-      "fuente": "DW.com",
-      "fecha": "2026-11-24T08:00:00.000Z",
-      "tema": "coconut water demand",
-      "idioma": "en"
     },
     {
       "titulo": "Jorge Rausch, chef con más de 30 años de experiencia: ‘El arroz con coco lleva leche de coco reducida con azúcar para dar color y sabor’",
