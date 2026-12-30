@@ -1,11 +1,19 @@
 {
-  "actualizado": "2026-12-29T19:53:24-05:00",
+  "actualizado": "2026-12-30T02:29:53-05:00",
   "noticias": [
     {
       "titulo": "Precio de coco hoy, datos históricos y capitalización de mercado",
       "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZE04WDZtakNtaWoyV2c5UXRsalhwTHpaVjlTWUhaTDljdTFiLVlJUXlLUWx2RTNxaFVrOUxuNTVSbTA3Zk4yTlBLVlNCaVQ1RnlLeENVd2N2QWhfRGV2ZnZhMjJhWXJweVlVMGVrZWY5cEt1ZVZNNDVSYUV5TS1mVw?oc=5",
       "fuente": "Bleap",
       "fecha": "2026-12-29T06:49:47.000Z",
+      "tema": "precio del coco",
+      "idioma": "es"
+    },
+    {
+      "titulo": "Precios del coco estables en India, 29 Dec 2026: EUR 4.85/kg FOB",
+      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjg4cG9YM01tR19vRkRRUE5ibFA2OXZhVG5IUmI2YVJjWHVaOXJzVFIyVkFkNTdYM2lJdFlkQU5JbWhFMU54aHcwUGtVekxDNEE5MW5sZHlib0VDXzB3VXZPZnlLcnZQaE1BME9oUGxFRzhpaWVkcTgxa0RhUGtGNnEwWUVYUlFKT1E4NWdoUW84b2M?oc=5",
+      "fuente": "CMB News",
+      "fecha": "2026-12-29T05:50:52.000Z",
       "tema": "precio del coco",
       "idioma": "es"
     },
@@ -66,26 +74,10 @@
       "idioma": "en"
     },
     {
-      "titulo": "TCDA Sets GH¢3 Fresh, GH¢3.50 Dry Coconut Price Floors: 6 outlets compared",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdWpESkhXVDNpa2tfUnZIaWtPdTIzV2ZWcDdKaml3UkUzQ3p4VXVGejVSTjl4N1RjV051Uk4xTGNXeUVSN0FzZjRrNEplVDRHMWpCa2psc3RGSzFWZDEtTm1SZXl0SmRfSHFEb2tDdUFFMU5aZThJTXRfdVYyanpUR0hiNUVGN2ZldHQzTHlacUdIYkl6NXJhRHpMY0VIZERxZE1KQnlMLWw0V0ZSLTFOMVltMHM5bDlFMVJxS1VucmNpUQ?oc=5",
-      "fuente": "NewsCord",
-      "fecha": "2026-12-22T06:22:19.000Z",
-      "tema": "coconut market prices",
-      "idioma": "en"
-    },
-    {
       "titulo": "Precios del coco suben en Ghana, 21 dic 2026",
       "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHJXMTdnX1NQY25tZmFvSGR6eWVYa3MyUG5GTXRkRER3YVZsajd2TEhSQVhzSmo4RjAzRU80b2tWMjRKVkp0QVQ2b1A3YjdCOF80bUZ6V21oN05BWEZuSGZMX1dja1VycXZLS3hsdHBCb3BDNnBzLXJ0bUhaR210c3F2RURpZG9hU2FEZXVQS1llOGs2d09jVzhWQTFETllPVlVscnFMNFM3Qlg0RkRqWnhR?oc=5",
       "fuente": "CMB News",
       "fecha": "2026-12-21T22:11:43.000Z",
-      "tema": "precio del coco",
-      "idioma": "es"
-    },
-    {
-      "titulo": "Director de Vita Coco Kenneth Sadowsky vende 249.600 dólares en acciones",
-      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa253QnM2MUd3Rl9rYzJMd25QWjBZTUhpdjV4dVcxdHh3ZzU0WDNzblJOZTc2blhTTGVCdTlrcVhmU3FoNnFOcEtnSHlTRm5KcHRsRVNvZ0lRdFZPdllEc1lGS1NnR1Bya210WEVRaXBkUVY2dElxTUhGNXBQemlRc2x3al95bHplRnlaNDZwbF9ZUkNHakZMT09BS3pDLUNvVm5kT2FDUEpFX0lLN0ZpZ0o1VENVRTN0eXJCcWMyc3hDSVZXb0g3ZG84T3pXQTFT?oc=5",
-      "fuente": "Investing.com España",
-      "fecha": "2026-12-21T21:31:00.000Z",
       "tema": "precio del coco",
       "idioma": "es"
     },
@@ -112,6 +104,14 @@
       "fecha": "2026-12-15T08:00:00.000Z",
       "tema": "precio del coco",
       "idioma": "es"
+    },
+    {
+      "titulo": "Coconut Prices Steady, India Copra MSP Rises, 11 Dec 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOclMzSTI0c3cwdGp4Si1IQ2EyRnZNV0lmSmJFUjdBTVZSUGFnVTJJdjl6WjFZVlVXRWxWVElFVEk0TUw5cS1VcUtIVWQ5TzliRHM5cVpsdFNRVjV2Ym5DVUFpanBmeWlGbkdLdzI1Wk5sYnpydFBwbG5HTlE2SUJQTEJBbG9ydGhZSktkT1lpWUhSUjlrcWZmUlNRVQ?oc=5",
+      "fuente": "CMB News",
+      "fecha": "2026-12-11T08:00:00.000Z",
+      "tema": "coconut market prices",
+      "idioma": "en"
     },
     {
       "titulo": "Beyond $1bn: How Vietnam can unlock more value from coconut industry",
@@ -170,7 +170,7 @@
       "idioma": "en"
     },
     {
-      "titulo": "Coconut Water Prices 2026: Weekly Export Prices",
+      "titulo": "Coconut Water Prices 2026: Weekly Prices",
       "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfX21MODJtSTREbnIxbjRRQl9teTROQjRqZTRrbjh1a0NrME8wc0ItX3dJUmdWZWZIbGtfVFdCTE1GdGhxQjY5dEtpWW55WHI3NjlsQ3FoN2NzeDg5eXhETkxR?oc=5",
       "fuente": "Tridge",
       "fecha": "2026-12-01T08:00:00.000Z",
