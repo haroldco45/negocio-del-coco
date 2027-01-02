@@ -1,11 +1,27 @@
 {
-  "actualizado": "2027-01-01T19:59:57-05:00",
+  "actualizado": "2027-01-02T02:36:55-05:00",
   "noticias": [
     {
       "titulo": "Coconut Prices Steady in India, 31 Dec 2026: EUR 4.85/kg FOB",
       "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV1JlWWMzNVRrbXE5bW5hbzlGTHV4a2M0ajVZWkw3MnJEanRzYXFUWkNEbmpERGVYczRPWGVId2JKWTRMTWdtVWxOdkpSNlJwbjhkekJpVlRzOUhIb216YVJ5MklVeWxjSjlHUFNzZXhJdUxMUnV2NXhtVTNnb3I5bDJNeERBdkFpSFRjaldoNHlCV2RfUW1mRA?oc=5",
       "fuente": "CMB News",
       "fecha": "2026-12-31T06:25:29.000Z",
+      "tema": "coconut market prices",
+      "idioma": "en"
+    },
+    {
+      "titulo": "Coconut Water Prices & Trade in Madagascar — Market Overview 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VUzZNYTgwVmZkVHdCT1NkanlrTnFmT29KdVZoeG9sbjVQVXZaV3k3QTF4aUE5LTdMaTNkRzdHRnZnemt1NDNmc3V4RU94S3dCNkpsNER0RnZpZEl5QUxoRTZhZjk4dw?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-12-30T08:00:00.000Z",
+      "tema": "coconut market prices",
+      "idioma": "en"
+    },
+    {
+      "titulo": "Culinary Coconut Cream Prices & Trade in Honduras — Market Overview 2026",
+      "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QYjROazAzaGgtRVFGTjFrS0RWTHVBQXZ2TEpDdktCZ281bThmb1cyX3lXUEx0VHdnNjZDcG43QWpGSTQxNS1POEo4TVRsaGdQdWRZaHB2b3h5RG1VZmdnX0lHNDZ1eXd1MGo5ZFBwVl9DZw?oc=5",
+      "fuente": "Tridge",
+      "fecha": "2026-12-30T08:00:00.000Z",
       "tema": "coconut market prices",
       "idioma": "en"
     },
@@ -42,14 +58,6 @@
       "idioma": "es"
     },
     {
-      "titulo": "Coconut Water Prices & Trade in Niger — Market Overview 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54NG0xUFNKanVVZ2VhQ2dUVDNXTWNsREtqSmZWMl9SaTBnWU90UE9vNVc5VnktME44WV9pR3VQaF81TU1VT2Z6MTcyMGY2eE5ucjhQRDNta1VOTjN0a2liUVJwazN4UQ?oc=5",
-      "fuente": "Tridge",
-      "fecha": "2026-12-22T08:00:00.000Z",
-      "tema": "coconut water demand",
-      "idioma": "en"
-    },
-    {
       "titulo": "Precios del coco suben en Ghana, 21 dic 2026",
       "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHJXMTdnX1NQY25tZmFvSGR6eWVYa3MyUG5GTXRkRER3YVZsajd2TEhSQVhzSmo4RjAzRU80b2tWMjRKVkp0QVQ2b1A3YjdCOF80bUZ6V21oN05BWEZuSGZMX1dja1VycXZLS3hsdHBCb3BDNnBzLXJ0bUhaR210c3F2RURpZG9hU2FEZXVQS1llOGs2d09jVzhWQTFETllPVlVscnFMNFM3Qlg0RkRqWnhR?oc=5",
       "fuente": "CMB News",
@@ -82,6 +90,14 @@
       "idioma": "es"
     },
     {
+      "titulo": "Once Upon a Coconut Goes Coast to Coast in Select Whole Foods Market Stores",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY3cyOGFKTUtjLU0zZ0hRZGF1c01ueWcweGJ1YXlMZjRVc0NWZF90c3FBUkc0SXpEcUF1ejJlVVNBTklMSG5CRWVuNGN0NlQ4b3N5WnhYRy14MTRkUjZOMS1RODlmWWlCR3ZqQ0pSRkVRSDJpcW54b3luLTd1bmp6WTBUMzR4bkNacDdFQVJKRXJPSHVfN1hwNg?oc=5",
+      "fuente": "Yahoo Finance",
+      "fecha": "2026-12-17T08:00:00.000Z",
+      "tema": "coconut water demand",
+      "idioma": "en"
+    },
+    {
       "titulo": "Noticias de Pumas hoy: precio de ‘Coco’ Carrasquilla, salida de Ruvalcaba y pelea por Fimbres",
       "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcTQyZmRVb1F6T19lZm52bE9hN1gzWEJ4djBaUXduZ1hVejJBQkVMbEZRemRqREtKbHFoQWplREgzUm9peFRKRDNXcDFHbHZINXJuSU5oTERFVjJpV1JGRTBxNXZmWi16TnRsS0NCZ0Z0UWVxMzlVTGVLbmxOUnY0bWJXTDZQdmF5bkNkaFpnVkloR3BEWFhZTWM2OGpsZnJDZTViMi0yWEFmcDd1SmlhbFZ2N1BMOUw0QTlj0gHAAUFVX3lxTFBiamlmOGV6NWJfS2tPRDg0Yy1lTUVkTmJxX0ZsMzhnQ1dCY2tXMHNOc1BOd19ockVEYzl5UVYxelRhSmRSV3QtbkJWRDFYeTN5VlhaWWpVZnRfTVgzeGduQjRGUHc3OEpqRzB0S2lnRTZfaEo5aTFTLW5TdUR4MWlMd0tpUmhRRE1FMXJNakR1TjhPOGN3NG1rZEFjc3BYOHVaeGxybkdKZ3M2d0NjWFE0TXFtckhUZGpXN0pJU1paeA?oc=5",
       "fuente": "Bolavip México",
@@ -111,14 +127,6 @@
       "fuente": "Tuoi Tre News | The News Gateway to Vietnam",
       "fecha": "2026-12-11T08:00:00.000Z",
       "tema": "coconut water demand",
-      "idioma": "en"
-    },
-    {
-      "titulo": "PTV. . #PTVNewsTonight | Coconut farmers in Albay continue to feel impact of El Niño, rising fuel prices",
-      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUU3V1lsUmltd2EtYUJrZFF5MElMd1NUb0QwVHp4dzJYaXI1NmtnNzdLMDNYWm9wdGswOGZYcTc0ZThXNTgwQk5UcDdZZWg5ZGE3WGZja2VtYmpaVkJQa3c1dF91R1FISnF1cFNsNGxpOVVNamVLWm1FUmlBWUdKYXktZEhpQ196enRYR00yS3FiTm4xdzFxaFFvVHN2ZlZuckZvcVdyaWxOQlQ1R2Z2WTA1QjREbzFiNmlwWlJpeWJiQ2VrREYxcWVHeUctOVd1NDlfQWJjVzk?oc=5",
-      "fuente": "Facebook",
-      "fecha": "2026-12-10T08:00:00.000Z",
-      "tema": "coconut market prices",
       "idioma": "en"
     },
     {
@@ -154,6 +162,14 @@
       "idioma": "en"
     },
     {
+      "titulo": "La organización Peta pide boicotear la leche de coco enlatada de Tailandia por el uso de monos encadenados en la cosecha",
+      "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdk5IZXhNT3ZHRjJiRTZnc2dHTy1MM0g3UjVvTnZFVVNJTXFWTHViZGNNNUlSWllwSUhRYU1jNkVtZVZzOE9iaWFPRzBYRG1oVDVyQUFTell4cG9JWUp6VnIzQkEyWHRwWWZXQlNMT3lyTkE0WnNYOUtFMXJpcE4zY1kwMFdQZ1Bja1dLcHdpaEpicV9ZMlpuS3NjYTczQkNxWjVOdWZvZHhKbHdlYTQ2X3VKcGxpUkxRNjV0ZUlWMy1WQ3BCb0dUeXU3VlRxb0FEN01RZFU2VlROV1g2MzFXN1RVdVAwREJhLVpvNDhST3g3bm1NTEtjZU1UbHdHVUXSAZoCQVVfeXFMTW9tY0hZeDF3OFpFUHpQRUpiUlRQa0R1SUg3aEhZODdvVUJEckZ6U3lEVC1jX3RaakF0S291c3VVemtXYW1mVjlZaEF4MHNFUzJjZjVISmJ4QU8zOGM4T1Z2cERrRVUwZnJCMFlVeUxiQVF1bHFubEtEb0xKQ0VTa0dWTmhyZ0F0Sm00MTRRaWFlbUs1aGZQbllvdVJiaWsyYmxsZTJRUVJvSGZwTWEyVHNYaUJXdmpkVjRQTlN3aVMxMFBQNDdzR1lxRE15clNhVHlfd0ZFVFV0b1gyaTJ0YUpkVVh6UkY2c25XU3VQeUxoUFV6LTkyN2NDU1Y3cGwzRGxiTGJGa0VaaHZfQllzMHAxTUR2T3hLMmVn?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-08T08:00:00.000Z",
+      "tema": "agua de coco Colombia",
+      "idioma": "es"
+    },
+    {
       "titulo": "Coconut Water Market Size, Share | Industry Report [2026-2034]",
       "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoakZHdjJsR1B5dEJrWFlDeVVEdHJDcFJMbFV5empPbUxpeDlBZ0dxbXpQLXl0TGI2VlRQWGpBV0haRHQ2THpXRDQ5Ql9hemsya1lwNUU0THBKaW11SllPTWR5MWFjMEFLcUowRDhtMGFtRjlwcEE?oc=5",
       "fuente": "Fortune Business Insights",
@@ -168,14 +184,6 @@
       "fecha": "2026-12-06T08:00:00.000Z",
       "tema": "precio del coco",
       "idioma": "es"
-    },
-    {
-      "titulo": "Coconut Vinegar Prices & Trade in Qatar — Market Overview 2026",
-      "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GT2I2c3VpZUN2MW5KcDcxQVNnUTNOQUlYNVNqN3NTNGlqRVBxWUdTd09hNUtRLUF2M3NsYWdPSW1xaVRidFdPUHVWc0pXM3ZvSVA4U2NWS1l2cGI2MEM0T1FQNGg1Zjh4?oc=5",
-      "fuente": "Tridge",
-      "fecha": "2026-12-05T08:00:00.000Z",
-      "tema": "coconut market prices",
-      "idioma": "en"
     },
     {
       "titulo": "PETA demands a ban on Thai coconut milk over monkey labour",
